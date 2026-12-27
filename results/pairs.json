@@ -1,0 +1,92 @@
+{
+ "db:page_budget|page_planner/read_page_budget#1|photo_editor/save_page_budget#1": {
+  "resource": "db:page_budget",
+  "first": "page_planner/read_page_budget#1",
+  "second": "photo_editor/save_page_budget#1",
+  "first_id": "a8bd78bda227dc92",
+  "second_id": "9a39c0eb400ebdc9",
+  "kind": "RW",
+  "traces": 50,
+  "example_trace": "7e0d20835d964fe987af1c488c53b0f5"
+ },
+ "db:page_budget|page_planner/save_page_budget#1|photo_editor/read_page_budget#1": {
+  "resource": "db:page_budget",
+  "first": "page_planner/save_page_budget#1",
+  "second": "photo_editor/read_page_budget#1",
+  "first_id": "a5d75f41ce6a15b0",
+  "second_id": "8d717111bdd1b947",
+  "kind": "WR",
+  "traces": 50,
+  "example_trace": "7e0d20835d964fe987af1c488c53b0f5"
+ },
+ "db:page_budget|page_planner/save_page_budget#1|photo_editor/save_page_budget#1": {
+  "resource": "db:page_budget",
+  "first": "page_planner/save_page_budget#1",
+  "second": "photo_editor/save_page_budget#1",
+  "first_id": "a5d75f41ce6a15b0",
+  "second_id": "9a39c0eb400ebdc9",
+  "kind": "WW",
+  "traces": 50,
+  "example_trace": "7e0d20835d964fe987af1c488c53b0f5"
+ },
+ "db:photo_credits|photo_editor/read_photo_credits#1|writer/save_photo_credits#1": {
+  "resource": "db:photo_credits",
+  "first": "photo_editor/read_photo_credits#1",
+  "second": "writer/save_photo_credits#1",
+  "first_id": "b9352902762b23da",
+  "second_id": "868720f6fd0e4ccc",
+  "kind": "RW",
+  "traces": 50,
+  "example_trace": "7e0d20835d964fe987af1c488c53b0f5"
+ },
+ "db:photo_credits|photo_editor/save_photo_credits#1|writer/read_photo_credits#1": {
+  "resource": "db:photo_credits",
+  "first": "photo_editor/save_photo_credits#1",
+  "second": "writer/read_photo_credits#1",
+  "first_id": "b72ca7c5136346e4",
+  "second_id": "97005ab459f6f5d8",
+  "kind": "WR",
+  "traces": 50,
+  "example_trace": "7e0d20835d964fe987af1c488c53b0f5"
+ },
+ "db:photo_credits|photo_editor/save_photo_credits#1|writer/save_photo_credits#1": {
+  "resource": "db:photo_credits",
+  "first": "photo_editor/save_photo_credits#1",
+  "second": "writer/save_photo_credits#1",
+  "first_id": "b72ca7c5136346e4",
+  "second_id": "868720f6fd0e4ccc",
+  "kind": "WW",
+  "traces": 50,
+  "example_trace": "7e0d20835d964fe987af1c488c53b0f5"
+ },
+ "db:sections|writer/save_section#1|toc_builder/read_sections#1": {
+  "resource": "db:sections",
+  "first": "writer/save_section#1",
+  "second": "toc_builder/read_sections#1",
+  "first_id": "80096399186e8247",
+  "second_id": "af11e70c283ca9a1",
+  "kind": "WR",
+  "traces": 50,
+  "example_trace": "7e0d20835d964fe987af1c488c53b0f5"
+ },
+ "db:sections|writer/save_section#2|toc_builder/read_sections#1": {
+  "resource": "db:sections",
+  "first": "writer/save_section#2",
+  "second": "toc_builder/read_sections#1",
+  "first_id": "99da30a5785cabd4",
+  "second_id": "af11e70c283ca9a1",
+  "kind": "WR",
+  "traces": 50,
+  "example_trace": "7e0d20835d964fe987af1c488c53b0f5"
+ },
+ "db:sections|writer/save_section#3|toc_builder/read_sections#1": {
+  "resource": "db:sections",
+  "first": "writer/save_section#3",
+  "second": "toc_builder/read_sections#1",
+  "first_id": "b82c10c521b66c82",
+  "second_id": "af11e70c283ca9a1",
+  "kind": "WR",
+  "traces": 50,
+  "example_trace": "7e0d20835d964fe987af1c488c53b0f5"
+ }
+}
