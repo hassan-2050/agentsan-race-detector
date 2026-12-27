@@ -19,7 +19,7 @@ def go(name, **kw):
 
 
 @pytest.mark.parametrize("name", APPS)
-@pytest.mark.parametrize("fix", [0, 1, 2, 3])
+@pytest.mark.parametrize("fix", [0, 1, 2, 3, 4])
 def test_normal_runs_pass(name, fix):
     _, r = go(name, fix=fix)
     assert r["ok"], r["problems"]

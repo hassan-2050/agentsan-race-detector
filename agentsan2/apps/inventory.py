@@ -62,5 +62,6 @@ APP = App(
     problems=problems,
     rules=[{"id": "preorder-comes-first", "kind": "limit", "resources": ["db:stock"], "says": "Everyone shares the stock, and the pre-order must be filled"},
            {"id": "confirm-after-orders", "kind": "precedes", "resources": ["db:orders"], "says": "Confirmations are written after all orders are recorded"}],
-    waits={1: {"confirmer": ["preorder_desk", "web_shop"]}, 2: {"web_shop": ["preorder_desk"]}},
+    waits={1: {"confirmer": ["preorder_desk", "web_shop"]}, 2: {"web_shop": ["preorder_desk"]},
+           4: {"web_shop": ["preorder_desk", "restocker"]}},      # added after the counted runs, on V2's advice
 )

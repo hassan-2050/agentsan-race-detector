@@ -4,13 +4,42 @@ Four AI agents finish a school yearbook overnight, sharing one small database. T
 
 ![Nine forced orders before and after the fixes](post/fig-orders.png)
 
+Version 1, on the yearbook:
+
 | | Normal runs correct | Forced runs correct | Races found |
 |---|---|---|---|
 | Before | 50 of 50 | 15 of 45 | 9 |
 | First fix | 50 of 50 | 35 of 45 | 0 |
 | Second fix | 70 of 70 | 45 of 45 | 0 |
 
-## How it works
+## Version 2
+
+The first detector trusted version checks, and missed the order bugs behind them. Version 2 reports those too, and was frozen (git tag `detector-freeze`) before the clinic app was written. 640 runs, 3 apps, 2 models, every conflicting pair forced into the opposite order:
+
+![Harmful orders found by each detector](post/fig-v2-found.png)
+
+| | V1 | V2 |
+|---|---|---|
+| Harmful orders found | 54 of 87 | 86 of 87 |
+| In the held-out clinic app | 24 of 38 | 38 of 38 |
+| False alarms, out of 153 harmless orders | 26 | 44 |
+
+![Forced runs that broke each app, before and after each fix](post/fig-v2-fixes.png)
+
+- `agentsan2/detector.py`, `rules.py`: the detector, and the app rules it can use (plain data)
+- `agentsan2/engine.py`, `apps/`: the harness and the three apps
+- `agentsan2/bench.py`, `analyse.py`, `sentry_read.py`: runs, scoring, and reading spans back from Sentry
+- `results2/main/`: the counted runs. `results2/posthoc/`: fix 4, decided after seeing them. The other folders are pilots and are not counted
+- `post/results.html`: every method, every case
+
+```
+python -m pytest tests2                 # no model or Sentry needed
+./run-counted.sh                        # set the model paths inside first
+python -m agentsan2.analyse results2/main --source sentry
+python -m agentsan2.demo                # one live clinic run with a bad order forced
+```
+
+## Version 1: how it works
 
 - `agentsan/yearbook.py`: the four agents, the two fixes, and the switch that forces an order
 - `agentsan/telemetry.py`: the Sentry spans (`gen_ai.invoke_agent`, `gen_ai.chat`, `gen_ai.execute_tool`)

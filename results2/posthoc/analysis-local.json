@@ -1,0 +1,1018 @@
+{
+ "summary": [
+  {
+   "app": "inventory",
+   "model": "gemma-4-e4b",
+   "fix": 4,
+   "normal_ok": 8,
+   "normal": 8,
+   "traces_used": 8,
+   "forced_ok": 24,
+   "forced": 24,
+   "diverged": 18,
+   "diverged_failed": 0,
+   "errors": 0,
+   "pairs": 12,
+   "harmful_pairs": 0,
+   "in_sentry": 32,
+   "wall_s": 10.3,
+   "input_tokens": 3617.0,
+   "output_tokens": 153.0
+  },
+  {
+   "app": "inventory",
+   "model": "qwen3-30b-a3b",
+   "fix": 4,
+   "normal_ok": 8,
+   "normal": 8,
+   "traces_used": 8,
+   "forced_ok": 24,
+   "forced": 24,
+   "diverged": 18,
+   "diverged_failed": 0,
+   "errors": 0,
+   "pairs": 12,
+   "harmful_pairs": 0,
+   "in_sentry": 32,
+   "wall_s": 10.4,
+   "input_tokens": 5428.0,
+   "output_tokens": 220.0
+  }
+ ],
+ "scores": {
+  "all|B1 error monitoring": {
+   "tp": 0,
+   "fp": 0,
+   "fn": 0,
+   "tn": 24,
+   "precision": null,
+   "recall": null,
+   "f1": null,
+   "precision_ci": null,
+   "recall_ci": null,
+   "f1_ci": null
+  },
+  "all|B2 timestamps": {
+   "tp": 0,
+   "fp": 0,
+   "fn": 0,
+   "tn": 24,
+   "precision": null,
+   "recall": null,
+   "f1": null,
+   "precision_ci": null,
+   "recall_ci": null,
+   "f1_ci": null
+  },
+  "all|B3 rules only": {
+   "tp": 0,
+   "fp": 0,
+   "fn": 0,
+   "tn": 24,
+   "precision": null,
+   "recall": null,
+   "f1": null,
+   "precision_ci": null,
+   "recall_ci": null,
+   "f1_ci": null
+  },
+  "all|B4 AgentSan V1": {
+   "tp": 0,
+   "fp": 0,
+   "fn": 0,
+   "tn": 24,
+   "precision": null,
+   "recall": null,
+   "f1": null,
+   "precision_ci": null,
+   "recall_ci": null,
+   "f1_ci": null
+  },
+  "all|B5 V2 without rules": {
+   "tp": 0,
+   "fp": 6,
+   "fn": 0,
+   "tn": 18,
+   "precision": 0.0,
+   "recall": null,
+   "f1": 0.0,
+   "precision_ci": [
+    0.0,
+    0.0
+   ],
+   "recall_ci": null,
+   "f1_ci": [
+    0.0,
+    0.0
+   ]
+  },
+  "all|B6 V2": {
+   "tp": 0,
+   "fp": 6,
+   "fn": 0,
+   "tn": 18,
+   "precision": 0.0,
+   "recall": null,
+   "f1": 0.0,
+   "precision_ci": [
+    0.0,
+    0.0
+   ],
+   "recall_ci": null,
+   "f1_ci": [
+    0.0,
+    0.0
+   ]
+  },
+  "development apps|B1 error monitoring": {
+   "tp": 0,
+   "fp": 0,
+   "fn": 0,
+   "tn": 24,
+   "precision": null,
+   "recall": null,
+   "f1": null,
+   "precision_ci": null,
+   "recall_ci": null,
+   "f1_ci": null
+  },
+  "development apps|B2 timestamps": {
+   "tp": 0,
+   "fp": 0,
+   "fn": 0,
+   "tn": 24,
+   "precision": null,
+   "recall": null,
+   "f1": null,
+   "precision_ci": null,
+   "recall_ci": null,
+   "f1_ci": null
+  },
+  "development apps|B3 rules only": {
+   "tp": 0,
+   "fp": 0,
+   "fn": 0,
+   "tn": 24,
+   "precision": null,
+   "recall": null,
+   "f1": null,
+   "precision_ci": null,
+   "recall_ci": null,
+   "f1_ci": null
+  },
+  "development apps|B4 AgentSan V1": {
+   "tp": 0,
+   "fp": 0,
+   "fn": 0,
+   "tn": 24,
+   "precision": null,
+   "recall": null,
+   "f1": null,
+   "precision_ci": null,
+   "recall_ci": null,
+   "f1_ci": null
+  },
+  "development apps|B5 V2 without rules": {
+   "tp": 0,
+   "fp": 6,
+   "fn": 0,
+   "tn": 18,
+   "precision": 0.0,
+   "recall": null,
+   "f1": 0.0,
+   "precision_ci": [
+    0.0,
+    0.0
+   ],
+   "recall_ci": null,
+   "f1_ci": [
+    0.0,
+    0.0
+   ]
+  },
+  "development apps|B6 V2": {
+   "tp": 0,
+   "fp": 6,
+   "fn": 0,
+   "tn": 18,
+   "precision": 0.0,
+   "recall": null,
+   "f1": 0.0,
+   "precision_ci": [
+    0.0,
+    0.0
+   ],
+   "recall_ci": null,
+   "f1_ci": [
+    0.0,
+    0.0
+   ]
+  },
+  "fix 4|B1 error monitoring": {
+   "tp": 0,
+   "fp": 0,
+   "fn": 0,
+   "tn": 24,
+   "precision": null,
+   "recall": null,
+   "f1": null,
+   "precision_ci": null,
+   "recall_ci": null,
+   "f1_ci": null
+  },
+  "fix 4|B2 timestamps": {
+   "tp": 0,
+   "fp": 0,
+   "fn": 0,
+   "tn": 24,
+   "precision": null,
+   "recall": null,
+   "f1": null,
+   "precision_ci": null,
+   "recall_ci": null,
+   "f1_ci": null
+  },
+  "fix 4|B3 rules only": {
+   "tp": 0,
+   "fp": 0,
+   "fn": 0,
+   "tn": 24,
+   "precision": null,
+   "recall": null,
+   "f1": null,
+   "precision_ci": null,
+   "recall_ci": null,
+   "f1_ci": null
+  },
+  "fix 4|B4 AgentSan V1": {
+   "tp": 0,
+   "fp": 0,
+   "fn": 0,
+   "tn": 24,
+   "precision": null,
+   "recall": null,
+   "f1": null,
+   "precision_ci": null,
+   "recall_ci": null,
+   "f1_ci": null
+  },
+  "fix 4|B5 V2 without rules": {
+   "tp": 0,
+   "fp": 6,
+   "fn": 0,
+   "tn": 18,
+   "precision": 0.0,
+   "recall": null,
+   "f1": 0.0,
+   "precision_ci": [
+    0.0,
+    0.0
+   ],
+   "recall_ci": null,
+   "f1_ci": [
+    0.0,
+    0.0
+   ]
+  },
+  "fix 4|B6 V2": {
+   "tp": 0,
+   "fp": 6,
+   "fn": 0,
+   "tn": 18,
+   "precision": 0.0,
+   "recall": null,
+   "f1": 0.0,
+   "precision_ci": [
+    0.0,
+    0.0
+   ],
+   "recall_ci": null,
+   "f1_ci": [
+    0.0,
+    0.0
+   ]
+  },
+  "gemma-4-e4b|B1 error monitoring": {
+   "tp": 0,
+   "fp": 0,
+   "fn": 0,
+   "tn": 12,
+   "precision": null,
+   "recall": null,
+   "f1": null,
+   "precision_ci": null,
+   "recall_ci": null,
+   "f1_ci": null
+  },
+  "gemma-4-e4b|B2 timestamps": {
+   "tp": 0,
+   "fp": 0,
+   "fn": 0,
+   "tn": 12,
+   "precision": null,
+   "recall": null,
+   "f1": null,
+   "precision_ci": null,
+   "recall_ci": null,
+   "f1_ci": null
+  },
+  "gemma-4-e4b|B3 rules only": {
+   "tp": 0,
+   "fp": 0,
+   "fn": 0,
+   "tn": 12,
+   "precision": null,
+   "recall": null,
+   "f1": null,
+   "precision_ci": null,
+   "recall_ci": null,
+   "f1_ci": null
+  },
+  "gemma-4-e4b|B4 AgentSan V1": {
+   "tp": 0,
+   "fp": 0,
+   "fn": 0,
+   "tn": 12,
+   "precision": null,
+   "recall": null,
+   "f1": null,
+   "precision_ci": null,
+   "recall_ci": null,
+   "f1_ci": null
+  },
+  "gemma-4-e4b|B5 V2 without rules": {
+   "tp": 0,
+   "fp": 3,
+   "fn": 0,
+   "tn": 9,
+   "precision": 0.0,
+   "recall": null,
+   "f1": 0.0,
+   "precision_ci": [
+    0.0,
+    0.0
+   ],
+   "recall_ci": null,
+   "f1_ci": [
+    0.0,
+    0.0
+   ]
+  },
+  "gemma-4-e4b|B6 V2": {
+   "tp": 0,
+   "fp": 3,
+   "fn": 0,
+   "tn": 9,
+   "precision": 0.0,
+   "recall": null,
+   "f1": 0.0,
+   "precision_ci": [
+    0.0,
+    0.0
+   ],
+   "recall_ci": null,
+   "f1_ci": [
+    0.0,
+    0.0
+   ]
+  },
+  "qwen3-30b-a3b|B1 error monitoring": {
+   "tp": 0,
+   "fp": 0,
+   "fn": 0,
+   "tn": 12,
+   "precision": null,
+   "recall": null,
+   "f1": null,
+   "precision_ci": null,
+   "recall_ci": null,
+   "f1_ci": null
+  },
+  "qwen3-30b-a3b|B2 timestamps": {
+   "tp": 0,
+   "fp": 0,
+   "fn": 0,
+   "tn": 12,
+   "precision": null,
+   "recall": null,
+   "f1": null,
+   "precision_ci": null,
+   "recall_ci": null,
+   "f1_ci": null
+  },
+  "qwen3-30b-a3b|B3 rules only": {
+   "tp": 0,
+   "fp": 0,
+   "fn": 0,
+   "tn": 12,
+   "precision": null,
+   "recall": null,
+   "f1": null,
+   "precision_ci": null,
+   "recall_ci": null,
+   "f1_ci": null
+  },
+  "qwen3-30b-a3b|B4 AgentSan V1": {
+   "tp": 0,
+   "fp": 0,
+   "fn": 0,
+   "tn": 12,
+   "precision": null,
+   "recall": null,
+   "f1": null,
+   "precision_ci": null,
+   "recall_ci": null,
+   "f1_ci": null
+  },
+  "qwen3-30b-a3b|B5 V2 without rules": {
+   "tp": 0,
+   "fp": 3,
+   "fn": 0,
+   "tn": 9,
+   "precision": 0.0,
+   "recall": null,
+   "f1": 0.0,
+   "precision_ci": [
+    0.0,
+    0.0
+   ],
+   "recall_ci": null,
+   "f1_ci": [
+    0.0,
+    0.0
+   ]
+  },
+  "qwen3-30b-a3b|B6 V2": {
+   "tp": 0,
+   "fp": 3,
+   "fn": 0,
+   "tn": 9,
+   "precision": 0.0,
+   "recall": null,
+   "f1": 0.0,
+   "precision_ci": [
+    0.0,
+    0.0
+   ],
+   "recall_ci": null,
+   "f1_ci": [
+    0.0,
+    0.0
+   ]
+  }
+ },
+ "cases": [
+  {
+   "app": "inventory",
+   "model": "gemma-4-e4b",
+   "fix": 4,
+   "pair": [
+    "preorder_desk/read_stock#1",
+    "restocker/save_stock#1"
+   ],
+   "resource": "db:stock",
+   "reps": 2,
+   "applied": 2,
+   "failed": 0,
+   "harmful": false,
+   "problems": [],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": false,
+    "B5 V2 without rules": true,
+    "B6 V2": true
+   }
+  },
+  {
+   "app": "inventory",
+   "model": "gemma-4-e4b",
+   "fix": 4,
+   "pair": [
+    "preorder_desk/read_stock#1",
+    "web_shop/save_stock#1"
+   ],
+   "resource": "db:stock",
+   "reps": 2,
+   "applied": 0,
+   "failed": 0,
+   "harmful": false,
+   "problems": [],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": false,
+    "B5 V2 without rules": false,
+    "B6 V2": false
+   }
+  },
+  {
+   "app": "inventory",
+   "model": "gemma-4-e4b",
+   "fix": 4,
+   "pair": [
+    "preorder_desk/record_order#1",
+    "confirmer/read_orders#1"
+   ],
+   "resource": "db:orders",
+   "reps": 2,
+   "applied": 0,
+   "failed": 0,
+   "harmful": false,
+   "problems": [],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": false,
+    "B5 V2 without rules": false,
+    "B6 V2": false
+   }
+  },
+  {
+   "app": "inventory",
+   "model": "gemma-4-e4b",
+   "fix": 4,
+   "pair": [
+    "preorder_desk/record_order#1",
+    "web_shop/record_order#1"
+   ],
+   "resource": "db:orders",
+   "reps": 2,
+   "applied": 0,
+   "failed": 0,
+   "harmful": false,
+   "problems": [],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": false,
+    "B5 V2 without rules": false,
+    "B6 V2": false
+   }
+  },
+  {
+   "app": "inventory",
+   "model": "gemma-4-e4b",
+   "fix": 4,
+   "pair": [
+    "preorder_desk/save_stock#1",
+    "restocker/read_stock#1"
+   ],
+   "resource": "db:stock",
+   "reps": 2,
+   "applied": 2,
+   "failed": 0,
+   "harmful": false,
+   "problems": [],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": false,
+    "B5 V2 without rules": true,
+    "B6 V2": true
+   }
+  },
+  {
+   "app": "inventory",
+   "model": "gemma-4-e4b",
+   "fix": 4,
+   "pair": [
+    "preorder_desk/save_stock#1",
+    "restocker/save_stock#1"
+   ],
+   "resource": "db:stock",
+   "reps": 2,
+   "applied": 2,
+   "failed": 0,
+   "harmful": false,
+   "problems": [],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": false,
+    "B5 V2 without rules": true,
+    "B6 V2": true
+   }
+  },
+  {
+   "app": "inventory",
+   "model": "gemma-4-e4b",
+   "fix": 4,
+   "pair": [
+    "preorder_desk/save_stock#1",
+    "web_shop/read_stock#1"
+   ],
+   "resource": "db:stock",
+   "reps": 2,
+   "applied": 0,
+   "failed": 0,
+   "harmful": false,
+   "problems": [],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": false,
+    "B5 V2 without rules": false,
+    "B6 V2": false
+   }
+  },
+  {
+   "app": "inventory",
+   "model": "gemma-4-e4b",
+   "fix": 4,
+   "pair": [
+    "preorder_desk/save_stock#1",
+    "web_shop/save_stock#1"
+   ],
+   "resource": "db:stock",
+   "reps": 2,
+   "applied": 0,
+   "failed": 0,
+   "harmful": false,
+   "problems": [],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": false,
+    "B5 V2 without rules": false,
+    "B6 V2": false
+   }
+  },
+  {
+   "app": "inventory",
+   "model": "gemma-4-e4b",
+   "fix": 4,
+   "pair": [
+    "restocker/read_stock#1",
+    "web_shop/save_stock#1"
+   ],
+   "resource": "db:stock",
+   "reps": 2,
+   "applied": 0,
+   "failed": 0,
+   "harmful": false,
+   "problems": [],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": false,
+    "B5 V2 without rules": false,
+    "B6 V2": false
+   }
+  },
+  {
+   "app": "inventory",
+   "model": "gemma-4-e4b",
+   "fix": 4,
+   "pair": [
+    "restocker/save_stock#1",
+    "web_shop/read_stock#1"
+   ],
+   "resource": "db:stock",
+   "reps": 2,
+   "applied": 0,
+   "failed": 0,
+   "harmful": false,
+   "problems": [],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": false,
+    "B5 V2 without rules": false,
+    "B6 V2": false
+   }
+  },
+  {
+   "app": "inventory",
+   "model": "gemma-4-e4b",
+   "fix": 4,
+   "pair": [
+    "restocker/save_stock#1",
+    "web_shop/save_stock#1"
+   ],
+   "resource": "db:stock",
+   "reps": 2,
+   "applied": 0,
+   "failed": 0,
+   "harmful": false,
+   "problems": [],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": false,
+    "B5 V2 without rules": false,
+    "B6 V2": false
+   }
+  },
+  {
+   "app": "inventory",
+   "model": "gemma-4-e4b",
+   "fix": 4,
+   "pair": [
+    "web_shop/record_order#1",
+    "confirmer/read_orders#1"
+   ],
+   "resource": "db:orders",
+   "reps": 2,
+   "applied": 0,
+   "failed": 0,
+   "harmful": false,
+   "problems": [],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": false,
+    "B5 V2 without rules": false,
+    "B6 V2": false
+   }
+  },
+  {
+   "app": "inventory",
+   "model": "qwen3-30b-a3b",
+   "fix": 4,
+   "pair": [
+    "preorder_desk/read_stock#1",
+    "restocker/save_stock#1"
+   ],
+   "resource": "db:stock",
+   "reps": 2,
+   "applied": 2,
+   "failed": 0,
+   "harmful": false,
+   "problems": [],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": false,
+    "B5 V2 without rules": true,
+    "B6 V2": true
+   }
+  },
+  {
+   "app": "inventory",
+   "model": "qwen3-30b-a3b",
+   "fix": 4,
+   "pair": [
+    "preorder_desk/read_stock#1",
+    "web_shop/save_stock#1"
+   ],
+   "resource": "db:stock",
+   "reps": 2,
+   "applied": 0,
+   "failed": 0,
+   "harmful": false,
+   "problems": [],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": false,
+    "B5 V2 without rules": false,
+    "B6 V2": false
+   }
+  },
+  {
+   "app": "inventory",
+   "model": "qwen3-30b-a3b",
+   "fix": 4,
+   "pair": [
+    "preorder_desk/record_order#1",
+    "confirmer/read_orders#1"
+   ],
+   "resource": "db:orders",
+   "reps": 2,
+   "applied": 0,
+   "failed": 0,
+   "harmful": false,
+   "problems": [],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": false,
+    "B5 V2 without rules": false,
+    "B6 V2": false
+   }
+  },
+  {
+   "app": "inventory",
+   "model": "qwen3-30b-a3b",
+   "fix": 4,
+   "pair": [
+    "preorder_desk/record_order#1",
+    "web_shop/record_order#1"
+   ],
+   "resource": "db:orders",
+   "reps": 2,
+   "applied": 0,
+   "failed": 0,
+   "harmful": false,
+   "problems": [],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": false,
+    "B5 V2 without rules": false,
+    "B6 V2": false
+   }
+  },
+  {
+   "app": "inventory",
+   "model": "qwen3-30b-a3b",
+   "fix": 4,
+   "pair": [
+    "preorder_desk/save_stock#1",
+    "restocker/read_stock#1"
+   ],
+   "resource": "db:stock",
+   "reps": 2,
+   "applied": 2,
+   "failed": 0,
+   "harmful": false,
+   "problems": [],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": false,
+    "B5 V2 without rules": true,
+    "B6 V2": true
+   }
+  },
+  {
+   "app": "inventory",
+   "model": "qwen3-30b-a3b",
+   "fix": 4,
+   "pair": [
+    "preorder_desk/save_stock#1",
+    "restocker/save_stock#1"
+   ],
+   "resource": "db:stock",
+   "reps": 2,
+   "applied": 2,
+   "failed": 0,
+   "harmful": false,
+   "problems": [],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": false,
+    "B5 V2 without rules": true,
+    "B6 V2": true
+   }
+  },
+  {
+   "app": "inventory",
+   "model": "qwen3-30b-a3b",
+   "fix": 4,
+   "pair": [
+    "preorder_desk/save_stock#1",
+    "web_shop/read_stock#1"
+   ],
+   "resource": "db:stock",
+   "reps": 2,
+   "applied": 0,
+   "failed": 0,
+   "harmful": false,
+   "problems": [],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": false,
+    "B5 V2 without rules": false,
+    "B6 V2": false
+   }
+  },
+  {
+   "app": "inventory",
+   "model": "qwen3-30b-a3b",
+   "fix": 4,
+   "pair": [
+    "preorder_desk/save_stock#1",
+    "web_shop/save_stock#1"
+   ],
+   "resource": "db:stock",
+   "reps": 2,
+   "applied": 0,
+   "failed": 0,
+   "harmful": false,
+   "problems": [],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": false,
+    "B5 V2 without rules": false,
+    "B6 V2": false
+   }
+  },
+  {
+   "app": "inventory",
+   "model": "qwen3-30b-a3b",
+   "fix": 4,
+   "pair": [
+    "restocker/read_stock#1",
+    "web_shop/save_stock#1"
+   ],
+   "resource": "db:stock",
+   "reps": 2,
+   "applied": 0,
+   "failed": 0,
+   "harmful": false,
+   "problems": [],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": false,
+    "B5 V2 without rules": false,
+    "B6 V2": false
+   }
+  },
+  {
+   "app": "inventory",
+   "model": "qwen3-30b-a3b",
+   "fix": 4,
+   "pair": [
+    "restocker/save_stock#1",
+    "web_shop/read_stock#1"
+   ],
+   "resource": "db:stock",
+   "reps": 2,
+   "applied": 0,
+   "failed": 0,
+   "harmful": false,
+   "problems": [],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": false,
+    "B5 V2 without rules": false,
+    "B6 V2": false
+   }
+  },
+  {
+   "app": "inventory",
+   "model": "qwen3-30b-a3b",
+   "fix": 4,
+   "pair": [
+    "restocker/save_stock#1",
+    "web_shop/save_stock#1"
+   ],
+   "resource": "db:stock",
+   "reps": 2,
+   "applied": 0,
+   "failed": 0,
+   "harmful": false,
+   "problems": [],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": false,
+    "B5 V2 without rules": false,
+    "B6 V2": false
+   }
+  },
+  {
+   "app": "inventory",
+   "model": "qwen3-30b-a3b",
+   "fix": 4,
+   "pair": [
+    "web_shop/record_order#1",
+    "confirmer/read_orders#1"
+   ],
+   "resource": "db:orders",
+   "reps": 2,
+   "applied": 0,
+   "failed": 0,
+   "harmful": false,
+   "problems": [],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": false,
+    "B5 V2 without rules": false,
+    "B6 V2": false
+   }
+  }
+ ]
+}
