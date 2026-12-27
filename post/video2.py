@@ -18,13 +18,14 @@ W, H, STAGE, VOICE = 1600, 900, 760, "bm_george"
 # picture, zoom (centre x %, centre y %, scale), narration. "{spoken|shown}" where the two differ.
 SHOTS = [
     ("live", None, "Four AI agents run a small clinic's schedule. Every save is checked for stale data. This is a real run, but I am holding one step back, to force an unlucky order. The urgent patient loses the first slot."),
-    ("2-green.jpg", None, "Normal runs never show this. This passing run, from my first agent team, looks fine in Sentry. But every tool call also records what it read and wrote, so I can ask a new question: did anything make these steps happen in this order?"),
+    ("6-clinic-green.jpg", None, "Normal runs never show this. This passing run looks fine in Sentry. But every tool call also records what it read and wrote, so I can ask a new question: did anything make these steps happen in this order?"),
+    ("7-clinic-failed.jpg", None, "Here is that unlucky order in Sentry. The urgent desk is held back, the routine desk books first, and the result says failed."),
     ("fig-idea.png", None, "If a message makes B wait, the order is safe. If B was only later by luck, one slow night can flip it."),
     ("fig-v2-found.png", None, "My first detector trusted version checks, and that was its blind spot. After I added them, it found none of the {twenty five|25} orders that still broke things. The new detector found all {twenty five|25}."),
     ("fig-v2-found.png", None, "It is not free. It raised {forty four|44} false alarms, and the old one raised {twenty six|26}. So a warning is only a lead. I force each order to see if it is real."),
     ("fig-v2-fixes.png", None, "I did that for three teams and two models: {six hundred and forty|640} runs. The clinic was written after I froze the detector, and it still found every harmful order there."),
     ("fig-v2-fixes.png", None, "The shop was the hard one. In an unlucky order, the models made new mistakes, like recording a sale twice. The detector still flagged those orders. When I followed its advice and made one more agent wait, all {forty eight|48} forced runs passed."),
-    ("4-fixed.jpg", None, "The fix that lasts is simple: one agent waits for the other. In this trace I held the page planner back, and the photo editor waited for it. A passing run can still be a lucky run, and your traces can tell you which."),
+    ("8-clinic-fixed.jpg", None, "The fix that lasts is simple: one agent waits for the other. In this trace I held the urgent desk back, and the routine desk waited for it. A passing run can still be a lucky run, and your traces can tell you which."),
 ]
 
 

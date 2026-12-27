@@ -136,6 +136,21 @@ I tagged this version in git before writing the clinic, so the clinic is a test 
 | After version checks were added | 0 of 25 | **25 of 25** |
 | False alarms, out of 153 harmless orders | **26** | 44 |
 
+Here is one from the clinic, with version checks already on. On a normal night the urgent desk books first:
+
+![Trace of a passing clinic run: the urgent desk finishes before the routine desk starts](https://raw.githubusercontent.com/hassan-2050/agentsan-race-detector/main/post/6-clinic-green.jpg)
+*A passing run. The first detector found no problem with who books first. Trace `d45ce7fd15754f0ab0a1d28231db1148`.*
+
+I held the urgent desk's booking back until the routine desk had booked. The version check worked and refused the urgent desk's old data, so it booked again, two hours later:
+
+![Trace of the failing clinic run, with race.result failed and the problem urgent_patient_not_first](https://raw.githubusercontent.com/hassan-2050/agentsan-race-detector/main/post/7-clinic-failed.jpg)
+*No update was lost, and the urgent patient still lost the first slot. On the right, `race.problems` says so. Trace `faceab9c3bdf4a428c6277f791a7589d`.*
+
+After the second fix, that order is impossible:
+
+![Trace after the fix: the routine desk makes no calls until the urgent desk is done](https://raw.githubusercontent.com/hassan-2050/agentsan-race-detector/main/post/8-clinic-fixed.jpg)
+*I held the urgent desk back for about seven seconds, and the routine desk waited. Trace `f6080c71cb114c139850c77488eee87d`.*
+
 **More warnings is the price.** About one in three of its warnings was harmless, most of them in the shop. Forcing the order is what tells them apart.
 
 The one it missed was a side effect. Gemma records the order before it saves the stock, so holding back the first step delayed the second one too. The detector had flagged that stock problem under another pair.
