@@ -3,6 +3,7 @@
 fix 0  jobs start on a timetable, nothing orders them
 fix 1  read-then-save writes are version-checked, plus the app's `waits[1]`
 fix 2  the same, plus the app's `waits[2]`
+fix 3  the same, plus idempotent tools where the app defines `once`: a retried job cannot be recorded twice
 force=(hold, until): the step `hold` may not start before `until` has finished. If every other agent is finished or
 waiting, that order is impossible and the run is marked diverged, without a timeout.
 """
@@ -37,6 +38,7 @@ class Tool:
     view: object = None         # read tools: stored value -> what the model sees
     apply: object = None        # write tools: (stored value, args) -> new stored value
     atomic: bool = False        # commutative append, never version-checked
+    once: object = None         # fix 3: (stored value, args) -> new value that replaces an earlier call for the same job
 
 
 @dataclass
@@ -159,7 +161,7 @@ class Run:
                 self.seen[agent, t.reads] = version
                 result = t.view(v) if t.view else v
             else:
-                new = t.apply(self.store.get(t.writes)[0], args)
+                new = (t.once if self.fix >= 3 and t.once else t.apply)(self.store.get(t.writes)[0], args)
                 if self.store.put(t.writes, new, ref["span_id"], self.seen.get((agent, t.writes), -1) if checked else None):
                     self.refs[ref["span_id"]] = ref
                     self.seen.pop((agent, t.writes), None)

@@ -19,7 +19,7 @@ def go(name, **kw):
 
 
 @pytest.mark.parametrize("name", APPS)
-@pytest.mark.parametrize("fix", [0, 1, 2])
+@pytest.mark.parametrize("fix", [0, 1, 2, 3])
 def test_normal_runs_pass(name, fix):
     _, r = go(name, fix=fix)
     assert r["ok"], r["problems"]
@@ -50,3 +50,9 @@ def test_v1_misses_the_order_bug_that_v2_reports():
     pair = ("db:page_budget", "page_planner/save_page_budget#1", "photo_editor/save_page_budget#1")
     assert pair not in baselines.b4_v1(r["spans"], app.rules, r)
     assert pair in baselines.b6_v2(r["spans"], app.rules, r)
+
+
+def test_fix_3_keeps_one_order_per_customer():
+    t = importlib.import_module("agentsan2.apps.inventory").APP.tools["record_order"]
+    first, again = {"customer": "Web customer", "backpacks": 6}, {"customer": "Web customer", "backpacks": 2}
+    assert len(t.apply([first], again)) == 2 and t.once([first], again) == [again]

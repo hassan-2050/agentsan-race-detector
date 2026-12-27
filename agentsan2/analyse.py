@@ -89,7 +89,7 @@ def main():
               f"harmful pairs {s['harmful_pairs']}/{s['pairs']}  errors {s['errors']}  {s['wall_s']} s  {s['input_tokens']:.0f}+{s['output_tokens']:.0f} tokens")
     scores = {}
     slices = {"all": lambda c: True, "development apps": lambda c: c["app"] != "appointments", "held-out app": lambda c: c["app"] == "appointments",
-              **{f"fix {f}": (lambda c, f=f: c["fix"] == f) for f in (0, 1, 2)}, **{m: (lambda c, m=m: c["model"] == m) for m in sorted({c["model"] for c in cs})}}
+              **{f"fix {f}": (lambda c, f=f: c["fix"] == f) for f in sorted({c['fix'] for c in cs})}, **{m: (lambda c, m=m: c["model"] == m) for m in sorted({c["model"] for c in cs})}}
     for name, keep in slices.items():
         sub = [c for c in cs if keep(c)]
         print(f"\n{name}: {len(sub)} cases, {sum(c['harmful'] for c in sub)} harmful")

@@ -1,0 +1,3585 @@
+{
+ "summary": [
+  {
+   "app": "appointments",
+   "model": "gemma-4-e4b",
+   "fix": 0,
+   "normal_ok": 3,
+   "normal": 3,
+   "traces_used": 3,
+   "forced_ok": 3,
+   "forced": 15,
+   "diverged": 0,
+   "diverged_failed": 0,
+   "errors": 0,
+   "pairs": 15,
+   "harmful_pairs": 12,
+   "in_sentry": 0,
+   "wall_s": 10.6,
+   "input_tokens": 4310,
+   "output_tokens": 186
+  },
+  {
+   "app": "appointments",
+   "model": "gemma-4-e4b",
+   "fix": 1,
+   "normal_ok": 3,
+   "normal": 3,
+   "traces_used": 3,
+   "forced_ok": 6,
+   "forced": 15,
+   "diverged": 3,
+   "diverged_failed": 2,
+   "errors": 0,
+   "pairs": 15,
+   "harmful_pairs": 7,
+   "in_sentry": 0,
+   "wall_s": 10.3,
+   "input_tokens": 4310,
+   "output_tokens": 186
+  },
+  {
+   "app": "appointments",
+   "model": "gemma-4-e4b",
+   "fix": 2,
+   "normal_ok": 3,
+   "normal": 3,
+   "traces_used": 3,
+   "forced_ok": 15,
+   "forced": 15,
+   "diverged": 15,
+   "diverged_failed": 0,
+   "errors": 0,
+   "pairs": 15,
+   "harmful_pairs": 0,
+   "in_sentry": 0,
+   "wall_s": 10.4,
+   "input_tokens": 4310,
+   "output_tokens": 186
+  },
+  {
+   "app": "inventory",
+   "model": "gemma-4-e4b",
+   "fix": 0,
+   "normal_ok": 3,
+   "normal": 3,
+   "traces_used": 3,
+   "forced_ok": 3,
+   "forced": 12,
+   "diverged": 0,
+   "diverged_failed": 0,
+   "errors": 0,
+   "pairs": 12,
+   "harmful_pairs": 9,
+   "in_sentry": 0,
+   "wall_s": 10.5,
+   "input_tokens": 3617,
+   "output_tokens": 153
+  },
+  {
+   "app": "inventory",
+   "model": "gemma-4-e4b",
+   "fix": 1,
+   "normal_ok": 3,
+   "normal": 3,
+   "traces_used": 3,
+   "forced_ok": 9,
+   "forced": 12,
+   "diverged": 2,
+   "diverged_failed": 0,
+   "errors": 0,
+   "pairs": 12,
+   "harmful_pairs": 3,
+   "in_sentry": 0,
+   "wall_s": 10.3,
+   "input_tokens": 3617,
+   "output_tokens": 153
+  },
+  {
+   "app": "inventory",
+   "model": "gemma-4-e4b",
+   "fix": 2,
+   "normal_ok": 3,
+   "normal": 3,
+   "traces_used": 3,
+   "forced_ok": 6,
+   "forced": 12,
+   "diverged": 6,
+   "diverged_failed": 4,
+   "errors": 0,
+   "pairs": 12,
+   "harmful_pairs": 2,
+   "in_sentry": 0,
+   "wall_s": 10.6,
+   "input_tokens": 3617,
+   "output_tokens": 153
+  },
+  {
+   "app": "yearbook",
+   "model": "gemma-4-e4b",
+   "fix": 0,
+   "normal_ok": 3,
+   "normal": 3,
+   "traces_used": 3,
+   "forced_ok": 3,
+   "forced": 9,
+   "diverged": 0,
+   "diverged_failed": 0,
+   "errors": 0,
+   "pairs": 9,
+   "harmful_pairs": 6,
+   "in_sentry": 0,
+   "wall_s": 14.5,
+   "input_tokens": 6737,
+   "output_tokens": 387
+  },
+  {
+   "app": "yearbook",
+   "model": "gemma-4-e4b",
+   "fix": 1,
+   "normal_ok": 3,
+   "normal": 3,
+   "traces_used": 3,
+   "forced_ok": 6,
+   "forced": 9,
+   "diverged": 3,
+   "diverged_failed": 0,
+   "errors": 0,
+   "pairs": 9,
+   "harmful_pairs": 3,
+   "in_sentry": 0,
+   "wall_s": 14.5,
+   "input_tokens": 6737,
+   "output_tokens": 387
+  },
+  {
+   "app": "yearbook",
+   "model": "gemma-4-e4b",
+   "fix": 2,
+   "normal_ok": 3,
+   "normal": 3,
+   "traces_used": 3,
+   "forced_ok": 9,
+   "forced": 9,
+   "diverged": 6,
+   "diverged_failed": 0,
+   "errors": 0,
+   "pairs": 9,
+   "harmful_pairs": 0,
+   "in_sentry": 0,
+   "wall_s": 14.5,
+   "input_tokens": 6737,
+   "output_tokens": 387
+  }
+ ],
+ "scores": {
+  "all|B1 error monitoring": {
+   "tp": 0,
+   "fp": 0,
+   "fn": 42,
+   "tn": 66,
+   "precision": null,
+   "recall": 0.0,
+   "f1": 0.0,
+   "precision_ci": null,
+   "recall_ci": [
+    0.0,
+    0.0
+   ],
+   "f1_ci": [
+    0.0,
+    0.0
+   ]
+  },
+  "all|B2 timestamps": {
+   "tp": 0,
+   "fp": 0,
+   "fn": 42,
+   "tn": 66,
+   "precision": null,
+   "recall": 0.0,
+   "f1": 0.0,
+   "precision_ci": null,
+   "recall_ci": [
+    0.0,
+    0.0
+   ],
+   "f1_ci": [
+    0.0,
+    0.0
+   ]
+  },
+  "all|B3 rules only": {
+   "tp": 0,
+   "fp": 0,
+   "fn": 42,
+   "tn": 66,
+   "precision": null,
+   "recall": 0.0,
+   "f1": 0.0,
+   "precision_ci": null,
+   "recall_ci": [
+    0.0,
+    0.0
+   ],
+   "f1_ci": [
+    0.0,
+    0.0
+   ]
+  },
+  "all|B4 AgentSan V1": {
+   "tp": 27,
+   "fp": 13,
+   "fn": 15,
+   "tn": 53,
+   "precision": 0.675,
+   "recall": 0.6428571428571429,
+   "f1": 0.6585365853658537,
+   "precision_ci": [
+    0.5263157894736842,
+    0.8222222222222222
+   ],
+   "recall_ci": [
+    0.49019607843137253,
+    0.782608695652174
+   ],
+   "f1_ci": [
+    0.5294117647058824,
+    0.7708333333333334
+   ]
+  },
+  "all|B5 V2 without rules": {
+   "tp": 41,
+   "fp": 24,
+   "fn": 1,
+   "tn": 42,
+   "precision": 0.6307692307692307,
+   "recall": 0.9761904761904762,
+   "f1": 0.7663551401869159,
+   "precision_ci": [
+    0.5142857142857142,
+    0.746268656716418
+   ],
+   "recall_ci": [
+    0.9210526315789473,
+    1.0
+   ],
+   "f1_ci": [
+    0.6666666666666666,
+    0.847457627118644
+   ]
+  },
+  "all|B6 V2": {
+   "tp": 41,
+   "fp": 18,
+   "fn": 1,
+   "tn": 48,
+   "precision": 0.6949152542372882,
+   "recall": 0.9761904761904762,
+   "f1": 0.8118811881188119,
+   "precision_ci": [
+    0.5714285714285714,
+    0.8135593220338984
+   ],
+   "recall_ci": [
+    0.9210526315789473,
+    1.0
+   ],
+   "f1_ci": [
+    0.717391304347826,
+    0.8909090909090909
+   ]
+  },
+  "development apps|B1 error monitoring": {
+   "tp": 0,
+   "fp": 0,
+   "fn": 23,
+   "tn": 40,
+   "precision": null,
+   "recall": 0.0,
+   "f1": 0.0,
+   "precision_ci": null,
+   "recall_ci": [
+    0.0,
+    0.0
+   ],
+   "f1_ci": [
+    0.0,
+    0.0
+   ]
+  },
+  "development apps|B2 timestamps": {
+   "tp": 0,
+   "fp": 0,
+   "fn": 23,
+   "tn": 40,
+   "precision": null,
+   "recall": 0.0,
+   "f1": 0.0,
+   "precision_ci": null,
+   "recall_ci": [
+    0.0,
+    0.0
+   ],
+   "f1_ci": [
+    0.0,
+    0.0
+   ]
+  },
+  "development apps|B3 rules only": {
+   "tp": 0,
+   "fp": 0,
+   "fn": 23,
+   "tn": 40,
+   "precision": null,
+   "recall": 0.0,
+   "f1": 0.0,
+   "precision_ci": null,
+   "recall_ci": [
+    0.0,
+    0.0
+   ],
+   "f1_ci": [
+    0.0,
+    0.0
+   ]
+  },
+  "development apps|B4 AgentSan V1": {
+   "tp": 15,
+   "fp": 7,
+   "fn": 8,
+   "tn": 33,
+   "precision": 0.6818181818181818,
+   "recall": 0.6521739130434783,
+   "f1": 0.6666666666666666,
+   "precision_ci": [
+    0.5,
+    0.8695652173913043
+   ],
+   "recall_ci": [
+    0.45454545454545453,
+    0.8421052631578947
+   ],
+   "f1_ci": [
+    0.4864864864864865,
+    0.8095238095238095
+   ]
+  },
+  "development apps|B5 V2 without rules": {
+   "tp": 22,
+   "fp": 22,
+   "fn": 1,
+   "tn": 18,
+   "precision": 0.5,
+   "recall": 0.9565217391304348,
+   "f1": 0.6567164179104478,
+   "precision_ci": [
+    0.3488372093023256,
+    0.6458333333333334
+   ],
+   "recall_ci": [
+    0.85,
+    1.0
+   ],
+   "f1_ci": [
+    0.5079365079365079,
+    0.7733333333333333
+   ]
+  },
+  "development apps|B6 V2": {
+   "tp": 22,
+   "fp": 16,
+   "fn": 1,
+   "tn": 24,
+   "precision": 0.5789473684210527,
+   "recall": 0.9565217391304348,
+   "f1": 0.7213114754098361,
+   "precision_ci": [
+    0.4146341463414634,
+    0.7297297297297297
+   ],
+   "recall_ci": [
+    0.85,
+    1.0
+   ],
+   "f1_ci": [
+    0.5714285714285714,
+    0.8307692307692308
+   ]
+  },
+  "held-out app|B1 error monitoring": {
+   "tp": 0,
+   "fp": 0,
+   "fn": 19,
+   "tn": 26,
+   "precision": null,
+   "recall": 0.0,
+   "f1": 0.0,
+   "precision_ci": null,
+   "recall_ci": [
+    0.0,
+    0.0
+   ],
+   "f1_ci": [
+    0.0,
+    0.0
+   ]
+  },
+  "held-out app|B2 timestamps": {
+   "tp": 0,
+   "fp": 0,
+   "fn": 19,
+   "tn": 26,
+   "precision": null,
+   "recall": 0.0,
+   "f1": 0.0,
+   "precision_ci": null,
+   "recall_ci": [
+    0.0,
+    0.0
+   ],
+   "f1_ci": [
+    0.0,
+    0.0
+   ]
+  },
+  "held-out app|B3 rules only": {
+   "tp": 0,
+   "fp": 0,
+   "fn": 19,
+   "tn": 26,
+   "precision": null,
+   "recall": 0.0,
+   "f1": 0.0,
+   "precision_ci": null,
+   "recall_ci": [
+    0.0,
+    0.0
+   ],
+   "f1_ci": [
+    0.0,
+    0.0
+   ]
+  },
+  "held-out app|B4 AgentSan V1": {
+   "tp": 12,
+   "fp": 6,
+   "fn": 7,
+   "tn": 20,
+   "precision": 0.6666666666666666,
+   "recall": 0.631578947368421,
+   "f1": 0.6486486486486487,
+   "precision_ci": [
+    0.4375,
+    0.875
+   ],
+   "recall_ci": [
+    0.4090909090909091,
+    0.8421052631578947
+   ],
+   "f1_ci": [
+    0.4444444444444444,
+    0.8125
+   ]
+  },
+  "held-out app|B5 V2 without rules": {
+   "tp": 19,
+   "fp": 2,
+   "fn": 0,
+   "tn": 24,
+   "precision": 0.9047619047619048,
+   "recall": 1.0,
+   "f1": 0.95,
+   "precision_ci": [
+    0.75,
+    1.0
+   ],
+   "recall_ci": [
+    1.0,
+    1.0
+   ],
+   "f1_ci": [
+    0.8571428571428571,
+    1.0
+   ]
+  },
+  "held-out app|B6 V2": {
+   "tp": 19,
+   "fp": 2,
+   "fn": 0,
+   "tn": 24,
+   "precision": 0.9047619047619048,
+   "recall": 1.0,
+   "f1": 0.95,
+   "precision_ci": [
+    0.75,
+    1.0
+   ],
+   "recall_ci": [
+    1.0,
+    1.0
+   ],
+   "f1_ci": [
+    0.8571428571428571,
+    1.0
+   ]
+  },
+  "fix 0|B1 error monitoring": {
+   "tp": 0,
+   "fp": 0,
+   "fn": 27,
+   "tn": 9,
+   "precision": null,
+   "recall": 0.0,
+   "f1": 0.0,
+   "precision_ci": null,
+   "recall_ci": [
+    0.0,
+    0.0
+   ],
+   "f1_ci": [
+    0.0,
+    0.0
+   ]
+  },
+  "fix 0|B2 timestamps": {
+   "tp": 0,
+   "fp": 0,
+   "fn": 27,
+   "tn": 9,
+   "precision": null,
+   "recall": 0.0,
+   "f1": 0.0,
+   "precision_ci": null,
+   "recall_ci": [
+    0.0,
+    0.0
+   ],
+   "f1_ci": [
+    0.0,
+    0.0
+   ]
+  },
+  "fix 0|B3 rules only": {
+   "tp": 0,
+   "fp": 0,
+   "fn": 27,
+   "tn": 9,
+   "precision": null,
+   "recall": 0.0,
+   "f1": 0.0,
+   "precision_ci": null,
+   "recall_ci": [
+    0.0,
+    0.0
+   ],
+   "f1_ci": [
+    0.0,
+    0.0
+   ]
+  },
+  "fix 0|B4 AgentSan V1": {
+   "tp": 27,
+   "fp": 9,
+   "fn": 0,
+   "tn": 0,
+   "precision": 0.75,
+   "recall": 1.0,
+   "f1": 0.8571428571428571,
+   "precision_ci": [
+    0.6111111111111112,
+    0.8888888888888888
+   ],
+   "recall_ci": [
+    1.0,
+    1.0
+   ],
+   "f1_ci": [
+    0.7586206896551724,
+    0.9411764705882353
+   ]
+  },
+  "fix 0|B5 V2 without rules": {
+   "tp": 26,
+   "fp": 6,
+   "fn": 1,
+   "tn": 3,
+   "precision": 0.8125,
+   "recall": 0.9629629629629629,
+   "f1": 0.8813559322033898,
+   "precision_ci": [
+    0.6666666666666666,
+    0.9393939393939394
+   ],
+   "recall_ci": [
+    0.8787878787878788,
+    1.0
+   ],
+   "f1_ci": [
+    0.7777777777777778,
+    0.9565217391304348
+   ]
+  },
+  "fix 0|B6 V2": {
+   "tp": 26,
+   "fp": 6,
+   "fn": 1,
+   "tn": 3,
+   "precision": 0.8125,
+   "recall": 0.9629629629629629,
+   "f1": 0.8813559322033898,
+   "precision_ci": [
+    0.6666666666666666,
+    0.9393939393939394
+   ],
+   "recall_ci": [
+    0.8787878787878788,
+    1.0
+   ],
+   "f1_ci": [
+    0.7777777777777778,
+    0.9565217391304348
+   ]
+  },
+  "fix 1|B1 error monitoring": {
+   "tp": 0,
+   "fp": 0,
+   "fn": 13,
+   "tn": 23,
+   "precision": null,
+   "recall": 0.0,
+   "f1": 0.0,
+   "precision_ci": null,
+   "recall_ci": [
+    0.0,
+    0.0
+   ],
+   "f1_ci": [
+    0.0,
+    0.0
+   ]
+  },
+  "fix 1|B2 timestamps": {
+   "tp": 0,
+   "fp": 0,
+   "fn": 13,
+   "tn": 23,
+   "precision": null,
+   "recall": 0.0,
+   "f1": 0.0,
+   "precision_ci": null,
+   "recall_ci": [
+    0.0,
+    0.0
+   ],
+   "f1_ci": [
+    0.0,
+    0.0
+   ]
+  },
+  "fix 1|B3 rules only": {
+   "tp": 0,
+   "fp": 0,
+   "fn": 13,
+   "tn": 23,
+   "precision": null,
+   "recall": 0.0,
+   "f1": 0.0,
+   "precision_ci": null,
+   "recall_ci": [
+    0.0,
+    0.0
+   ],
+   "f1_ci": [
+    0.0,
+    0.0
+   ]
+  },
+  "fix 1|B4 AgentSan V1": {
+   "tp": 0,
+   "fp": 4,
+   "fn": 13,
+   "tn": 19,
+   "precision": 0.0,
+   "recall": 0.0,
+   "f1": 0.0,
+   "precision_ci": [
+    0.0,
+    0.0
+   ],
+   "recall_ci": [
+    0.0,
+    0.0
+   ],
+   "f1_ci": [
+    0.0,
+    0.0
+   ]
+  },
+  "fix 1|B5 V2 without rules": {
+   "tp": 13,
+   "fp": 11,
+   "fn": 0,
+   "tn": 12,
+   "precision": 0.5416666666666666,
+   "recall": 1.0,
+   "f1": 0.7027027027027027,
+   "precision_ci": [
+    0.34782608695652173,
+    0.7307692307692307
+   ],
+   "recall_ci": [
+    1.0,
+    1.0
+   ],
+   "f1_ci": [
+    0.5161290322580645,
+    0.8444444444444444
+   ]
+  },
+  "fix 1|B6 V2": {
+   "tp": 13,
+   "fp": 8,
+   "fn": 0,
+   "tn": 15,
+   "precision": 0.6190476190476191,
+   "recall": 1.0,
+   "f1": 0.7647058823529411,
+   "precision_ci": [
+    0.4,
+    0.8235294117647058
+   ],
+   "recall_ci": [
+    1.0,
+    1.0
+   ],
+   "f1_ci": [
+    0.5714285714285714,
+    0.9032258064516129
+   ]
+  },
+  "fix 2|B1 error monitoring": {
+   "tp": 0,
+   "fp": 0,
+   "fn": 2,
+   "tn": 34,
+   "precision": null,
+   "recall": 0.0,
+   "f1": 0.0,
+   "precision_ci": null,
+   "recall_ci": [
+    0.0,
+    0.0
+   ],
+   "f1_ci": [
+    0.0,
+    0.0
+   ]
+  },
+  "fix 2|B2 timestamps": {
+   "tp": 0,
+   "fp": 0,
+   "fn": 2,
+   "tn": 34,
+   "precision": null,
+   "recall": 0.0,
+   "f1": 0.0,
+   "precision_ci": null,
+   "recall_ci": [
+    0.0,
+    0.0
+   ],
+   "f1_ci": [
+    0.0,
+    0.0
+   ]
+  },
+  "fix 2|B3 rules only": {
+   "tp": 0,
+   "fp": 0,
+   "fn": 2,
+   "tn": 34,
+   "precision": null,
+   "recall": 0.0,
+   "f1": 0.0,
+   "precision_ci": null,
+   "recall_ci": [
+    0.0,
+    0.0
+   ],
+   "f1_ci": [
+    0.0,
+    0.0
+   ]
+  },
+  "fix 2|B4 AgentSan V1": {
+   "tp": 0,
+   "fp": 0,
+   "fn": 2,
+   "tn": 34,
+   "precision": null,
+   "recall": 0.0,
+   "f1": 0.0,
+   "precision_ci": null,
+   "recall_ci": [
+    0.0,
+    0.0
+   ],
+   "f1_ci": [
+    0.0,
+    0.0
+   ]
+  },
+  "fix 2|B5 V2 without rules": {
+   "tp": 2,
+   "fp": 7,
+   "fn": 0,
+   "tn": 27,
+   "precision": 0.2222222222222222,
+   "recall": 1.0,
+   "f1": 0.36363636363636365,
+   "precision_ci": [
+    0.0,
+    0.5714285714285714
+   ],
+   "recall_ci": [
+    1.0,
+    1.0
+   ],
+   "f1_ci": [
+    0.0,
+    0.7272727272727273
+   ]
+  },
+  "fix 2|B6 V2": {
+   "tp": 2,
+   "fp": 4,
+   "fn": 0,
+   "tn": 30,
+   "precision": 0.3333333333333333,
+   "recall": 1.0,
+   "f1": 0.5,
+   "precision_ci": [
+    0.0,
+    0.8
+   ],
+   "recall_ci": [
+    1.0,
+    1.0
+   ],
+   "f1_ci": [
+    0.0,
+    0.8888888888888888
+   ]
+  },
+  "gemma-4-e4b|B1 error monitoring": {
+   "tp": 0,
+   "fp": 0,
+   "fn": 42,
+   "tn": 66,
+   "precision": null,
+   "recall": 0.0,
+   "f1": 0.0,
+   "precision_ci": null,
+   "recall_ci": [
+    0.0,
+    0.0
+   ],
+   "f1_ci": [
+    0.0,
+    0.0
+   ]
+  },
+  "gemma-4-e4b|B2 timestamps": {
+   "tp": 0,
+   "fp": 0,
+   "fn": 42,
+   "tn": 66,
+   "precision": null,
+   "recall": 0.0,
+   "f1": 0.0,
+   "precision_ci": null,
+   "recall_ci": [
+    0.0,
+    0.0
+   ],
+   "f1_ci": [
+    0.0,
+    0.0
+   ]
+  },
+  "gemma-4-e4b|B3 rules only": {
+   "tp": 0,
+   "fp": 0,
+   "fn": 42,
+   "tn": 66,
+   "precision": null,
+   "recall": 0.0,
+   "f1": 0.0,
+   "precision_ci": null,
+   "recall_ci": [
+    0.0,
+    0.0
+   ],
+   "f1_ci": [
+    0.0,
+    0.0
+   ]
+  },
+  "gemma-4-e4b|B4 AgentSan V1": {
+   "tp": 27,
+   "fp": 13,
+   "fn": 15,
+   "tn": 53,
+   "precision": 0.675,
+   "recall": 0.6428571428571429,
+   "f1": 0.6585365853658537,
+   "precision_ci": [
+    0.5263157894736842,
+    0.8222222222222222
+   ],
+   "recall_ci": [
+    0.49019607843137253,
+    0.782608695652174
+   ],
+   "f1_ci": [
+    0.5294117647058824,
+    0.7708333333333334
+   ]
+  },
+  "gemma-4-e4b|B5 V2 without rules": {
+   "tp": 41,
+   "fp": 24,
+   "fn": 1,
+   "tn": 42,
+   "precision": 0.6307692307692307,
+   "recall": 0.9761904761904762,
+   "f1": 0.7663551401869159,
+   "precision_ci": [
+    0.5142857142857142,
+    0.746268656716418
+   ],
+   "recall_ci": [
+    0.9210526315789473,
+    1.0
+   ],
+   "f1_ci": [
+    0.6666666666666666,
+    0.847457627118644
+   ]
+  },
+  "gemma-4-e4b|B6 V2": {
+   "tp": 41,
+   "fp": 18,
+   "fn": 1,
+   "tn": 48,
+   "precision": 0.6949152542372882,
+   "recall": 0.9761904761904762,
+   "f1": 0.8118811881188119,
+   "precision_ci": [
+    0.5714285714285714,
+    0.8135593220338984
+   ],
+   "recall_ci": [
+    0.9210526315789473,
+    1.0
+   ],
+   "f1_ci": [
+    0.717391304347826,
+    0.8909090909090909
+   ]
+  }
+ },
+ "cases": [
+  {
+   "app": "appointments",
+   "model": "gemma-4-e4b",
+   "fix": 0,
+   "pair": [
+    "cancellation_desk/free_slot#1",
+    "reminder_desk/read_schedule#1"
+   ],
+   "resource": "db:schedule",
+   "reps": 1,
+   "applied": 1,
+   "failed": 1,
+   "harmful": true,
+   "problems": [
+    "reminders_stale",
+    "urgent_patient_not_first"
+   ],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": true,
+    "B5 V2 without rules": true,
+    "B6 V2": true
+   }
+  },
+  {
+   "app": "appointments",
+   "model": "gemma-4-e4b",
+   "fix": 0,
+   "pair": [
+    "cancellation_desk/free_slot#1",
+    "routine_desk/book_slot#1"
+   ],
+   "resource": "db:schedule",
+   "reps": 1,
+   "applied": 1,
+   "failed": 1,
+   "harmful": true,
+   "problems": [
+    "urgent_patient_not_first"
+   ],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": true,
+    "B5 V2 without rules": true,
+    "B6 V2": true
+   }
+  },
+  {
+   "app": "appointments",
+   "model": "gemma-4-e4b",
+   "fix": 0,
+   "pair": [
+    "cancellation_desk/free_slot#1",
+    "routine_desk/read_schedule#1"
+   ],
+   "resource": "db:schedule",
+   "reps": 1,
+   "applied": 1,
+   "failed": 1,
+   "harmful": true,
+   "problems": [
+    "urgent_patient_not_first"
+   ],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": true,
+    "B5 V2 without rules": true,
+    "B6 V2": true
+   }
+  },
+  {
+   "app": "appointments",
+   "model": "gemma-4-e4b",
+   "fix": 0,
+   "pair": [
+    "cancellation_desk/free_slot#1",
+    "urgent_desk/book_slot#1"
+   ],
+   "resource": "db:schedule",
+   "reps": 1,
+   "applied": 1,
+   "failed": 1,
+   "harmful": true,
+   "problems": [
+    "urgent_patient_not_first"
+   ],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": true,
+    "B5 V2 without rules": true,
+    "B6 V2": true
+   }
+  },
+  {
+   "app": "appointments",
+   "model": "gemma-4-e4b",
+   "fix": 0,
+   "pair": [
+    "cancellation_desk/free_slot#1",
+    "urgent_desk/read_schedule#1"
+   ],
+   "resource": "db:schedule",
+   "reps": 1,
+   "applied": 1,
+   "failed": 1,
+   "harmful": true,
+   "problems": [
+    "urgent_patient_not_first"
+   ],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": true,
+    "B5 V2 without rules": true,
+    "B6 V2": true
+   }
+  },
+  {
+   "app": "appointments",
+   "model": "gemma-4-e4b",
+   "fix": 0,
+   "pair": [
+    "cancellation_desk/log_change#1",
+    "routine_desk/log_change#1"
+   ],
+   "resource": "db:log",
+   "reps": 1,
+   "applied": 1,
+   "failed": 0,
+   "harmful": false,
+   "problems": [],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": true,
+    "B5 V2 without rules": false,
+    "B6 V2": false
+   }
+  },
+  {
+   "app": "appointments",
+   "model": "gemma-4-e4b",
+   "fix": 0,
+   "pair": [
+    "cancellation_desk/log_change#1",
+    "urgent_desk/log_change#1"
+   ],
+   "resource": "db:log",
+   "reps": 1,
+   "applied": 1,
+   "failed": 0,
+   "harmful": false,
+   "problems": [],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": true,
+    "B5 V2 without rules": false,
+    "B6 V2": false
+   }
+  },
+  {
+   "app": "appointments",
+   "model": "gemma-4-e4b",
+   "fix": 0,
+   "pair": [
+    "cancellation_desk/read_schedule#1",
+    "routine_desk/book_slot#1"
+   ],
+   "resource": "db:schedule",
+   "reps": 1,
+   "applied": 1,
+   "failed": 1,
+   "harmful": true,
+   "problems": [
+    "urgent_patient_not_first"
+   ],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": true,
+    "B5 V2 without rules": true,
+    "B6 V2": true
+   }
+  },
+  {
+   "app": "appointments",
+   "model": "gemma-4-e4b",
+   "fix": 0,
+   "pair": [
+    "cancellation_desk/read_schedule#1",
+    "urgent_desk/book_slot#1"
+   ],
+   "resource": "db:schedule",
+   "reps": 1,
+   "applied": 1,
+   "failed": 1,
+   "harmful": true,
+   "problems": [
+    "urgent_patient_not_first"
+   ],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": true,
+    "B5 V2 without rules": true,
+    "B6 V2": true
+   }
+  },
+  {
+   "app": "appointments",
+   "model": "gemma-4-e4b",
+   "fix": 0,
+   "pair": [
+    "routine_desk/book_slot#1",
+    "reminder_desk/read_schedule#1"
+   ],
+   "resource": "db:schedule",
+   "reps": 1,
+   "applied": 1,
+   "failed": 1,
+   "harmful": true,
+   "problems": [
+    "reminders_stale"
+   ],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": true,
+    "B5 V2 without rules": true,
+    "B6 V2": true
+   }
+  },
+  {
+   "app": "appointments",
+   "model": "gemma-4-e4b",
+   "fix": 0,
+   "pair": [
+    "urgent_desk/book_slot#1",
+    "reminder_desk/read_schedule#1"
+   ],
+   "resource": "db:schedule",
+   "reps": 1,
+   "applied": 1,
+   "failed": 1,
+   "harmful": true,
+   "problems": [
+    "lost_booking",
+    "reminders_stale"
+   ],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": true,
+    "B5 V2 without rules": true,
+    "B6 V2": true
+   }
+  },
+  {
+   "app": "appointments",
+   "model": "gemma-4-e4b",
+   "fix": 0,
+   "pair": [
+    "urgent_desk/book_slot#1",
+    "routine_desk/book_slot#1"
+   ],
+   "resource": "db:schedule",
+   "reps": 1,
+   "applied": 1,
+   "failed": 1,
+   "harmful": true,
+   "problems": [
+    "lost_booking"
+   ],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": true,
+    "B5 V2 without rules": true,
+    "B6 V2": true
+   }
+  },
+  {
+   "app": "appointments",
+   "model": "gemma-4-e4b",
+   "fix": 0,
+   "pair": [
+    "urgent_desk/book_slot#1",
+    "routine_desk/read_schedule#1"
+   ],
+   "resource": "db:schedule",
+   "reps": 1,
+   "applied": 1,
+   "failed": 1,
+   "harmful": true,
+   "problems": [
+    "lost_booking",
+    "urgent_patient_not_first"
+   ],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": true,
+    "B5 V2 without rules": true,
+    "B6 V2": true
+   }
+  },
+  {
+   "app": "appointments",
+   "model": "gemma-4-e4b",
+   "fix": 0,
+   "pair": [
+    "urgent_desk/log_change#1",
+    "routine_desk/log_change#1"
+   ],
+   "resource": "db:log",
+   "reps": 1,
+   "applied": 1,
+   "failed": 0,
+   "harmful": false,
+   "problems": [],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": true,
+    "B5 V2 without rules": false,
+    "B6 V2": false
+   }
+  },
+  {
+   "app": "appointments",
+   "model": "gemma-4-e4b",
+   "fix": 0,
+   "pair": [
+    "urgent_desk/read_schedule#1",
+    "routine_desk/book_slot#1"
+   ],
+   "resource": "db:schedule",
+   "reps": 1,
+   "applied": 1,
+   "failed": 1,
+   "harmful": true,
+   "problems": [
+    "urgent_patient_not_first"
+   ],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": true,
+    "B5 V2 without rules": true,
+    "B6 V2": true
+   }
+  },
+  {
+   "app": "appointments",
+   "model": "gemma-4-e4b",
+   "fix": 1,
+   "pair": [
+    "cancellation_desk/free_slot#1",
+    "reminder_desk/read_schedule#1"
+   ],
+   "resource": "db:schedule",
+   "reps": 1,
+   "applied": 0,
+   "failed": 0,
+   "harmful": false,
+   "problems": [],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": false,
+    "B5 V2 without rules": false,
+    "B6 V2": false
+   }
+  },
+  {
+   "app": "appointments",
+   "model": "gemma-4-e4b",
+   "fix": 1,
+   "pair": [
+    "cancellation_desk/free_slot#1",
+    "routine_desk/book_slot#1"
+   ],
+   "resource": "db:schedule",
+   "reps": 1,
+   "applied": 1,
+   "failed": 1,
+   "harmful": true,
+   "problems": [
+    "urgent_patient_not_first"
+   ],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": false,
+    "B5 V2 without rules": true,
+    "B6 V2": true
+   }
+  },
+  {
+   "app": "appointments",
+   "model": "gemma-4-e4b",
+   "fix": 1,
+   "pair": [
+    "cancellation_desk/free_slot#1",
+    "routine_desk/read_schedule#1"
+   ],
+   "resource": "db:schedule",
+   "reps": 1,
+   "applied": 1,
+   "failed": 1,
+   "harmful": true,
+   "problems": [
+    "urgent_patient_not_first"
+   ],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": false,
+    "B5 V2 without rules": true,
+    "B6 V2": true
+   }
+  },
+  {
+   "app": "appointments",
+   "model": "gemma-4-e4b",
+   "fix": 1,
+   "pair": [
+    "cancellation_desk/free_slot#1",
+    "urgent_desk/book_slot#1"
+   ],
+   "resource": "db:schedule",
+   "reps": 1,
+   "applied": 1,
+   "failed": 1,
+   "harmful": true,
+   "problems": [
+    "urgent_patient_not_first"
+   ],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": false,
+    "B5 V2 without rules": true,
+    "B6 V2": true
+   }
+  },
+  {
+   "app": "appointments",
+   "model": "gemma-4-e4b",
+   "fix": 1,
+   "pair": [
+    "cancellation_desk/free_slot#1",
+    "urgent_desk/read_schedule#1"
+   ],
+   "resource": "db:schedule",
+   "reps": 1,
+   "applied": 1,
+   "failed": 0,
+   "harmful": false,
+   "problems": [],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": false,
+    "B5 V2 without rules": true,
+    "B6 V2": true
+   }
+  },
+  {
+   "app": "appointments",
+   "model": "gemma-4-e4b",
+   "fix": 1,
+   "pair": [
+    "cancellation_desk/log_change#1",
+    "routine_desk/log_change#1"
+   ],
+   "resource": "db:log",
+   "reps": 1,
+   "applied": 1,
+   "failed": 0,
+   "harmful": false,
+   "problems": [],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": true,
+    "B5 V2 without rules": false,
+    "B6 V2": false
+   }
+  },
+  {
+   "app": "appointments",
+   "model": "gemma-4-e4b",
+   "fix": 1,
+   "pair": [
+    "cancellation_desk/log_change#1",
+    "urgent_desk/log_change#1"
+   ],
+   "resource": "db:log",
+   "reps": 1,
+   "applied": 1,
+   "failed": 0,
+   "harmful": false,
+   "problems": [],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": true,
+    "B5 V2 without rules": false,
+    "B6 V2": false
+   }
+  },
+  {
+   "app": "appointments",
+   "model": "gemma-4-e4b",
+   "fix": 1,
+   "pair": [
+    "cancellation_desk/read_schedule#1",
+    "routine_desk/book_slot#1"
+   ],
+   "resource": "db:schedule",
+   "reps": 1,
+   "applied": 1,
+   "failed": 1,
+   "harmful": true,
+   "problems": [
+    "urgent_patient_not_first"
+   ],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": false,
+    "B5 V2 without rules": true,
+    "B6 V2": true
+   }
+  },
+  {
+   "app": "appointments",
+   "model": "gemma-4-e4b",
+   "fix": 1,
+   "pair": [
+    "cancellation_desk/read_schedule#1",
+    "urgent_desk/book_slot#1"
+   ],
+   "resource": "db:schedule",
+   "reps": 1,
+   "applied": 1,
+   "failed": 1,
+   "harmful": true,
+   "problems": [
+    "urgent_patient_not_first"
+   ],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": false,
+    "B5 V2 without rules": true,
+    "B6 V2": true
+   }
+  },
+  {
+   "app": "appointments",
+   "model": "gemma-4-e4b",
+   "fix": 1,
+   "pair": [
+    "routine_desk/book_slot#1",
+    "reminder_desk/read_schedule#1"
+   ],
+   "resource": "db:schedule",
+   "reps": 1,
+   "applied": 0,
+   "failed": 0,
+   "harmful": false,
+   "problems": [],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": false,
+    "B5 V2 without rules": false,
+    "B6 V2": false
+   }
+  },
+  {
+   "app": "appointments",
+   "model": "gemma-4-e4b",
+   "fix": 1,
+   "pair": [
+    "urgent_desk/book_slot#1",
+    "reminder_desk/read_schedule#1"
+   ],
+   "resource": "db:schedule",
+   "reps": 1,
+   "applied": 0,
+   "failed": 0,
+   "harmful": false,
+   "problems": [],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": false,
+    "B5 V2 without rules": false,
+    "B6 V2": false
+   }
+  },
+  {
+   "app": "appointments",
+   "model": "gemma-4-e4b",
+   "fix": 1,
+   "pair": [
+    "urgent_desk/book_slot#1",
+    "routine_desk/book_slot#1"
+   ],
+   "resource": "db:schedule",
+   "reps": 1,
+   "applied": 1,
+   "failed": 1,
+   "harmful": true,
+   "problems": [
+    "urgent_patient_not_first"
+   ],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": false,
+    "B5 V2 without rules": true,
+    "B6 V2": true
+   }
+  },
+  {
+   "app": "appointments",
+   "model": "gemma-4-e4b",
+   "fix": 1,
+   "pair": [
+    "urgent_desk/book_slot#1",
+    "routine_desk/read_schedule#1"
+   ],
+   "resource": "db:schedule",
+   "reps": 1,
+   "applied": 1,
+   "failed": 0,
+   "harmful": false,
+   "problems": [],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": false,
+    "B5 V2 without rules": true,
+    "B6 V2": true
+   }
+  },
+  {
+   "app": "appointments",
+   "model": "gemma-4-e4b",
+   "fix": 1,
+   "pair": [
+    "urgent_desk/log_change#1",
+    "routine_desk/log_change#1"
+   ],
+   "resource": "db:log",
+   "reps": 1,
+   "applied": 1,
+   "failed": 0,
+   "harmful": false,
+   "problems": [],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": true,
+    "B5 V2 without rules": false,
+    "B6 V2": false
+   }
+  },
+  {
+   "app": "appointments",
+   "model": "gemma-4-e4b",
+   "fix": 1,
+   "pair": [
+    "urgent_desk/read_schedule#1",
+    "routine_desk/book_slot#1"
+   ],
+   "resource": "db:schedule",
+   "reps": 1,
+   "applied": 1,
+   "failed": 1,
+   "harmful": true,
+   "problems": [
+    "urgent_patient_not_first"
+   ],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": false,
+    "B5 V2 without rules": true,
+    "B6 V2": true
+   }
+  },
+  {
+   "app": "appointments",
+   "model": "gemma-4-e4b",
+   "fix": 2,
+   "pair": [
+    "cancellation_desk/free_slot#1",
+    "reminder_desk/read_schedule#1"
+   ],
+   "resource": "db:schedule",
+   "reps": 1,
+   "applied": 0,
+   "failed": 0,
+   "harmful": false,
+   "problems": [],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": false,
+    "B5 V2 without rules": false,
+    "B6 V2": false
+   }
+  },
+  {
+   "app": "appointments",
+   "model": "gemma-4-e4b",
+   "fix": 2,
+   "pair": [
+    "cancellation_desk/free_slot#1",
+    "routine_desk/book_slot#1"
+   ],
+   "resource": "db:schedule",
+   "reps": 1,
+   "applied": 0,
+   "failed": 0,
+   "harmful": false,
+   "problems": [],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": false,
+    "B5 V2 without rules": false,
+    "B6 V2": false
+   }
+  },
+  {
+   "app": "appointments",
+   "model": "gemma-4-e4b",
+   "fix": 2,
+   "pair": [
+    "cancellation_desk/free_slot#1",
+    "routine_desk/read_schedule#1"
+   ],
+   "resource": "db:schedule",
+   "reps": 1,
+   "applied": 0,
+   "failed": 0,
+   "harmful": false,
+   "problems": [],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": false,
+    "B5 V2 without rules": false,
+    "B6 V2": false
+   }
+  },
+  {
+   "app": "appointments",
+   "model": "gemma-4-e4b",
+   "fix": 2,
+   "pair": [
+    "cancellation_desk/free_slot#1",
+    "urgent_desk/book_slot#1"
+   ],
+   "resource": "db:schedule",
+   "reps": 1,
+   "applied": 0,
+   "failed": 0,
+   "harmful": false,
+   "problems": [],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": false,
+    "B5 V2 without rules": false,
+    "B6 V2": false
+   }
+  },
+  {
+   "app": "appointments",
+   "model": "gemma-4-e4b",
+   "fix": 2,
+   "pair": [
+    "cancellation_desk/free_slot#1",
+    "urgent_desk/read_schedule#1"
+   ],
+   "resource": "db:schedule",
+   "reps": 1,
+   "applied": 0,
+   "failed": 0,
+   "harmful": false,
+   "problems": [],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": false,
+    "B5 V2 without rules": false,
+    "B6 V2": false
+   }
+  },
+  {
+   "app": "appointments",
+   "model": "gemma-4-e4b",
+   "fix": 2,
+   "pair": [
+    "cancellation_desk/log_change#1",
+    "routine_desk/log_change#1"
+   ],
+   "resource": "db:log",
+   "reps": 1,
+   "applied": 0,
+   "failed": 0,
+   "harmful": false,
+   "problems": [],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": false,
+    "B5 V2 without rules": false,
+    "B6 V2": false
+   }
+  },
+  {
+   "app": "appointments",
+   "model": "gemma-4-e4b",
+   "fix": 2,
+   "pair": [
+    "cancellation_desk/log_change#1",
+    "urgent_desk/log_change#1"
+   ],
+   "resource": "db:log",
+   "reps": 1,
+   "applied": 0,
+   "failed": 0,
+   "harmful": false,
+   "problems": [],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": false,
+    "B5 V2 without rules": false,
+    "B6 V2": false
+   }
+  },
+  {
+   "app": "appointments",
+   "model": "gemma-4-e4b",
+   "fix": 2,
+   "pair": [
+    "cancellation_desk/read_schedule#1",
+    "routine_desk/book_slot#1"
+   ],
+   "resource": "db:schedule",
+   "reps": 1,
+   "applied": 0,
+   "failed": 0,
+   "harmful": false,
+   "problems": [],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": false,
+    "B5 V2 without rules": false,
+    "B6 V2": false
+   }
+  },
+  {
+   "app": "appointments",
+   "model": "gemma-4-e4b",
+   "fix": 2,
+   "pair": [
+    "cancellation_desk/read_schedule#1",
+    "urgent_desk/book_slot#1"
+   ],
+   "resource": "db:schedule",
+   "reps": 1,
+   "applied": 0,
+   "failed": 0,
+   "harmful": false,
+   "problems": [],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": false,
+    "B5 V2 without rules": false,
+    "B6 V2": false
+   }
+  },
+  {
+   "app": "appointments",
+   "model": "gemma-4-e4b",
+   "fix": 2,
+   "pair": [
+    "routine_desk/book_slot#1",
+    "reminder_desk/read_schedule#1"
+   ],
+   "resource": "db:schedule",
+   "reps": 1,
+   "applied": 0,
+   "failed": 0,
+   "harmful": false,
+   "problems": [],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": false,
+    "B5 V2 without rules": false,
+    "B6 V2": false
+   }
+  },
+  {
+   "app": "appointments",
+   "model": "gemma-4-e4b",
+   "fix": 2,
+   "pair": [
+    "urgent_desk/book_slot#1",
+    "reminder_desk/read_schedule#1"
+   ],
+   "resource": "db:schedule",
+   "reps": 1,
+   "applied": 0,
+   "failed": 0,
+   "harmful": false,
+   "problems": [],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": false,
+    "B5 V2 without rules": false,
+    "B6 V2": false
+   }
+  },
+  {
+   "app": "appointments",
+   "model": "gemma-4-e4b",
+   "fix": 2,
+   "pair": [
+    "urgent_desk/book_slot#1",
+    "routine_desk/book_slot#1"
+   ],
+   "resource": "db:schedule",
+   "reps": 1,
+   "applied": 0,
+   "failed": 0,
+   "harmful": false,
+   "problems": [],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": false,
+    "B5 V2 without rules": false,
+    "B6 V2": false
+   }
+  },
+  {
+   "app": "appointments",
+   "model": "gemma-4-e4b",
+   "fix": 2,
+   "pair": [
+    "urgent_desk/book_slot#1",
+    "routine_desk/read_schedule#1"
+   ],
+   "resource": "db:schedule",
+   "reps": 1,
+   "applied": 0,
+   "failed": 0,
+   "harmful": false,
+   "problems": [],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": false,
+    "B5 V2 without rules": false,
+    "B6 V2": false
+   }
+  },
+  {
+   "app": "appointments",
+   "model": "gemma-4-e4b",
+   "fix": 2,
+   "pair": [
+    "urgent_desk/log_change#1",
+    "routine_desk/log_change#1"
+   ],
+   "resource": "db:log",
+   "reps": 1,
+   "applied": 0,
+   "failed": 0,
+   "harmful": false,
+   "problems": [],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": false,
+    "B5 V2 without rules": false,
+    "B6 V2": false
+   }
+  },
+  {
+   "app": "appointments",
+   "model": "gemma-4-e4b",
+   "fix": 2,
+   "pair": [
+    "urgent_desk/read_schedule#1",
+    "routine_desk/book_slot#1"
+   ],
+   "resource": "db:schedule",
+   "reps": 1,
+   "applied": 0,
+   "failed": 0,
+   "harmful": false,
+   "problems": [],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": false,
+    "B5 V2 without rules": false,
+    "B6 V2": false
+   }
+  },
+  {
+   "app": "inventory",
+   "model": "gemma-4-e4b",
+   "fix": 0,
+   "pair": [
+    "preorder_desk/read_stock#1",
+    "restocker/save_stock#1"
+   ],
+   "resource": "db:stock",
+   "reps": 1,
+   "applied": 1,
+   "failed": 0,
+   "harmful": false,
+   "problems": [],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": true,
+    "B5 V2 without rules": true,
+    "B6 V2": true
+   }
+  },
+  {
+   "app": "inventory",
+   "model": "gemma-4-e4b",
+   "fix": 0,
+   "pair": [
+    "preorder_desk/read_stock#1",
+    "web_shop/save_stock#1"
+   ],
+   "resource": "db:stock",
+   "reps": 1,
+   "applied": 1,
+   "failed": 0,
+   "harmful": false,
+   "problems": [],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": true,
+    "B5 V2 without rules": true,
+    "B6 V2": true
+   }
+  },
+  {
+   "app": "inventory",
+   "model": "gemma-4-e4b",
+   "fix": 0,
+   "pair": [
+    "preorder_desk/record_order#1",
+    "confirmer/read_orders#1"
+   ],
+   "resource": "db:orders",
+   "reps": 1,
+   "applied": 1,
+   "failed": 1,
+   "harmful": true,
+   "problems": [
+    "confirmation_stale",
+    "stock_wrong"
+   ],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": true,
+    "B5 V2 without rules": true,
+    "B6 V2": true
+   }
+  },
+  {
+   "app": "inventory",
+   "model": "gemma-4-e4b",
+   "fix": 0,
+   "pair": [
+    "preorder_desk/record_order#1",
+    "web_shop/record_order#1"
+   ],
+   "resource": "db:orders",
+   "reps": 1,
+   "applied": 1,
+   "failed": 1,
+   "harmful": true,
+   "problems": [
+    "stock_wrong"
+   ],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": true,
+    "B5 V2 without rules": false,
+    "B6 V2": false
+   }
+  },
+  {
+   "app": "inventory",
+   "model": "gemma-4-e4b",
+   "fix": 0,
+   "pair": [
+    "preorder_desk/save_stock#1",
+    "restocker/read_stock#1"
+   ],
+   "resource": "db:stock",
+   "reps": 1,
+   "applied": 1,
+   "failed": 1,
+   "harmful": true,
+   "problems": [
+    "stock_wrong"
+   ],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": true,
+    "B5 V2 without rules": true,
+    "B6 V2": true
+   }
+  },
+  {
+   "app": "inventory",
+   "model": "gemma-4-e4b",
+   "fix": 0,
+   "pair": [
+    "preorder_desk/save_stock#1",
+    "restocker/save_stock#1"
+   ],
+   "resource": "db:stock",
+   "reps": 1,
+   "applied": 1,
+   "failed": 1,
+   "harmful": true,
+   "problems": [
+    "stock_wrong"
+   ],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": true,
+    "B5 V2 without rules": true,
+    "B6 V2": true
+   }
+  },
+  {
+   "app": "inventory",
+   "model": "gemma-4-e4b",
+   "fix": 0,
+   "pair": [
+    "preorder_desk/save_stock#1",
+    "web_shop/read_stock#1"
+   ],
+   "resource": "db:stock",
+   "reps": 1,
+   "applied": 1,
+   "failed": 1,
+   "harmful": true,
+   "problems": [
+    "stock_wrong"
+   ],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": true,
+    "B5 V2 without rules": true,
+    "B6 V2": true
+   }
+  },
+  {
+   "app": "inventory",
+   "model": "gemma-4-e4b",
+   "fix": 0,
+   "pair": [
+    "preorder_desk/save_stock#1",
+    "web_shop/save_stock#1"
+   ],
+   "resource": "db:stock",
+   "reps": 1,
+   "applied": 1,
+   "failed": 1,
+   "harmful": true,
+   "problems": [
+    "stock_wrong"
+   ],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": true,
+    "B5 V2 without rules": true,
+    "B6 V2": true
+   }
+  },
+  {
+   "app": "inventory",
+   "model": "gemma-4-e4b",
+   "fix": 0,
+   "pair": [
+    "restocker/read_stock#1",
+    "web_shop/save_stock#1"
+   ],
+   "resource": "db:stock",
+   "reps": 1,
+   "applied": 1,
+   "failed": 0,
+   "harmful": false,
+   "problems": [],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": true,
+    "B5 V2 without rules": true,
+    "B6 V2": true
+   }
+  },
+  {
+   "app": "inventory",
+   "model": "gemma-4-e4b",
+   "fix": 0,
+   "pair": [
+    "restocker/save_stock#1",
+    "web_shop/read_stock#1"
+   ],
+   "resource": "db:stock",
+   "reps": 1,
+   "applied": 1,
+   "failed": 1,
+   "harmful": true,
+   "problems": [
+    "stock_wrong"
+   ],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": true,
+    "B5 V2 without rules": true,
+    "B6 V2": true
+   }
+  },
+  {
+   "app": "inventory",
+   "model": "gemma-4-e4b",
+   "fix": 0,
+   "pair": [
+    "restocker/save_stock#1",
+    "web_shop/save_stock#1"
+   ],
+   "resource": "db:stock",
+   "reps": 1,
+   "applied": 1,
+   "failed": 1,
+   "harmful": true,
+   "problems": [
+    "stock_wrong"
+   ],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": true,
+    "B5 V2 without rules": true,
+    "B6 V2": true
+   }
+  },
+  {
+   "app": "inventory",
+   "model": "gemma-4-e4b",
+   "fix": 0,
+   "pair": [
+    "web_shop/record_order#1",
+    "confirmer/read_orders#1"
+   ],
+   "resource": "db:orders",
+   "reps": 1,
+   "applied": 1,
+   "failed": 1,
+   "harmful": true,
+   "problems": [
+    "confirmation_stale"
+   ],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": true,
+    "B5 V2 without rules": true,
+    "B6 V2": true
+   }
+  },
+  {
+   "app": "inventory",
+   "model": "gemma-4-e4b",
+   "fix": 1,
+   "pair": [
+    "preorder_desk/read_stock#1",
+    "restocker/save_stock#1"
+   ],
+   "resource": "db:stock",
+   "reps": 1,
+   "applied": 1,
+   "failed": 0,
+   "harmful": false,
+   "problems": [],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": false,
+    "B5 V2 without rules": true,
+    "B6 V2": true
+   }
+  },
+  {
+   "app": "inventory",
+   "model": "gemma-4-e4b",
+   "fix": 1,
+   "pair": [
+    "preorder_desk/read_stock#1",
+    "web_shop/save_stock#1"
+   ],
+   "resource": "db:stock",
+   "reps": 1,
+   "applied": 1,
+   "failed": 0,
+   "harmful": false,
+   "problems": [],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": false,
+    "B5 V2 without rules": true,
+    "B6 V2": true
+   }
+  },
+  {
+   "app": "inventory",
+   "model": "gemma-4-e4b",
+   "fix": 1,
+   "pair": [
+    "preorder_desk/record_order#1",
+    "confirmer/read_orders#1"
+   ],
+   "resource": "db:orders",
+   "reps": 1,
+   "applied": 0,
+   "failed": 0,
+   "harmful": false,
+   "problems": [],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": false,
+    "B5 V2 without rules": false,
+    "B6 V2": false
+   }
+  },
+  {
+   "app": "inventory",
+   "model": "gemma-4-e4b",
+   "fix": 1,
+   "pair": [
+    "preorder_desk/record_order#1",
+    "web_shop/record_order#1"
+   ],
+   "resource": "db:orders",
+   "reps": 1,
+   "applied": 1,
+   "failed": 0,
+   "harmful": false,
+   "problems": [],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": true,
+    "B5 V2 without rules": false,
+    "B6 V2": false
+   }
+  },
+  {
+   "app": "inventory",
+   "model": "gemma-4-e4b",
+   "fix": 1,
+   "pair": [
+    "preorder_desk/save_stock#1",
+    "restocker/read_stock#1"
+   ],
+   "resource": "db:stock",
+   "reps": 1,
+   "applied": 1,
+   "failed": 0,
+   "harmful": false,
+   "problems": [],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": false,
+    "B5 V2 without rules": true,
+    "B6 V2": true
+   }
+  },
+  {
+   "app": "inventory",
+   "model": "gemma-4-e4b",
+   "fix": 1,
+   "pair": [
+    "preorder_desk/save_stock#1",
+    "restocker/save_stock#1"
+   ],
+   "resource": "db:stock",
+   "reps": 1,
+   "applied": 1,
+   "failed": 1,
+   "harmful": true,
+   "problems": [
+    "confirmation_stale",
+    "order_missing_or_duplicate",
+    "oversold",
+    "preorder_short",
+    "stock_wrong"
+   ],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": false,
+    "B5 V2 without rules": true,
+    "B6 V2": true
+   }
+  },
+  {
+   "app": "inventory",
+   "model": "gemma-4-e4b",
+   "fix": 1,
+   "pair": [
+    "preorder_desk/save_stock#1",
+    "web_shop/read_stock#1"
+   ],
+   "resource": "db:stock",
+   "reps": 1,
+   "applied": 1,
+   "failed": 1,
+   "harmful": true,
+   "problems": [
+    "confirmation_stale",
+    "order_missing_or_duplicate",
+    "oversold",
+    "preorder_short",
+    "stock_wrong"
+   ],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": false,
+    "B5 V2 without rules": true,
+    "B6 V2": true
+   }
+  },
+  {
+   "app": "inventory",
+   "model": "gemma-4-e4b",
+   "fix": 1,
+   "pair": [
+    "preorder_desk/save_stock#1",
+    "web_shop/save_stock#1"
+   ],
+   "resource": "db:stock",
+   "reps": 1,
+   "applied": 1,
+   "failed": 0,
+   "harmful": false,
+   "problems": [],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": false,
+    "B5 V2 without rules": true,
+    "B6 V2": true
+   }
+  },
+  {
+   "app": "inventory",
+   "model": "gemma-4-e4b",
+   "fix": 1,
+   "pair": [
+    "restocker/read_stock#1",
+    "web_shop/save_stock#1"
+   ],
+   "resource": "db:stock",
+   "reps": 1,
+   "applied": 1,
+   "failed": 0,
+   "harmful": false,
+   "problems": [],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": false,
+    "B5 V2 without rules": true,
+    "B6 V2": true
+   }
+  },
+  {
+   "app": "inventory",
+   "model": "gemma-4-e4b",
+   "fix": 1,
+   "pair": [
+    "restocker/save_stock#1",
+    "web_shop/read_stock#1"
+   ],
+   "resource": "db:stock",
+   "reps": 1,
+   "applied": 1,
+   "failed": 1,
+   "harmful": true,
+   "problems": [
+    "confirmation_stale",
+    "order_missing_or_duplicate",
+    "stock_wrong"
+   ],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": false,
+    "B5 V2 without rules": true,
+    "B6 V2": true
+   }
+  },
+  {
+   "app": "inventory",
+   "model": "gemma-4-e4b",
+   "fix": 1,
+   "pair": [
+    "restocker/save_stock#1",
+    "web_shop/save_stock#1"
+   ],
+   "resource": "db:stock",
+   "reps": 1,
+   "applied": 1,
+   "failed": 0,
+   "harmful": false,
+   "problems": [],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": false,
+    "B5 V2 without rules": true,
+    "B6 V2": true
+   }
+  },
+  {
+   "app": "inventory",
+   "model": "gemma-4-e4b",
+   "fix": 1,
+   "pair": [
+    "web_shop/record_order#1",
+    "confirmer/read_orders#1"
+   ],
+   "resource": "db:orders",
+   "reps": 1,
+   "applied": 0,
+   "failed": 0,
+   "harmful": false,
+   "problems": [],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": false,
+    "B5 V2 without rules": false,
+    "B6 V2": false
+   }
+  },
+  {
+   "app": "inventory",
+   "model": "gemma-4-e4b",
+   "fix": 2,
+   "pair": [
+    "preorder_desk/read_stock#1",
+    "restocker/save_stock#1"
+   ],
+   "resource": "db:stock",
+   "reps": 1,
+   "applied": 1,
+   "failed": 0,
+   "harmful": false,
+   "problems": [],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": false,
+    "B5 V2 without rules": true,
+    "B6 V2": true
+   }
+  },
+  {
+   "app": "inventory",
+   "model": "gemma-4-e4b",
+   "fix": 2,
+   "pair": [
+    "preorder_desk/read_stock#1",
+    "web_shop/save_stock#1"
+   ],
+   "resource": "db:stock",
+   "reps": 1,
+   "applied": 0,
+   "failed": 0,
+   "harmful": false,
+   "problems": [],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": false,
+    "B5 V2 without rules": false,
+    "B6 V2": false
+   }
+  },
+  {
+   "app": "inventory",
+   "model": "gemma-4-e4b",
+   "fix": 2,
+   "pair": [
+    "preorder_desk/record_order#1",
+    "confirmer/read_orders#1"
+   ],
+   "resource": "db:orders",
+   "reps": 1,
+   "applied": 0,
+   "failed": 0,
+   "harmful": false,
+   "problems": [],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": false,
+    "B5 V2 without rules": false,
+    "B6 V2": false
+   }
+  },
+  {
+   "app": "inventory",
+   "model": "gemma-4-e4b",
+   "fix": 2,
+   "pair": [
+    "preorder_desk/record_order#1",
+    "web_shop/record_order#1"
+   ],
+   "resource": "db:orders",
+   "reps": 1,
+   "applied": 0,
+   "failed": 0,
+   "harmful": false,
+   "problems": [],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": false,
+    "B5 V2 without rules": false,
+    "B6 V2": false
+   }
+  },
+  {
+   "app": "inventory",
+   "model": "gemma-4-e4b",
+   "fix": 2,
+   "pair": [
+    "preorder_desk/save_stock#1",
+    "restocker/read_stock#1"
+   ],
+   "resource": "db:stock",
+   "reps": 1,
+   "applied": 1,
+   "failed": 0,
+   "harmful": false,
+   "problems": [],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": false,
+    "B5 V2 without rules": true,
+    "B6 V2": true
+   }
+  },
+  {
+   "app": "inventory",
+   "model": "gemma-4-e4b",
+   "fix": 2,
+   "pair": [
+    "preorder_desk/save_stock#1",
+    "restocker/save_stock#1"
+   ],
+   "resource": "db:stock",
+   "reps": 1,
+   "applied": 1,
+   "failed": 1,
+   "harmful": true,
+   "problems": [
+    "confirmation_stale",
+    "order_missing_or_duplicate",
+    "oversold",
+    "preorder_short",
+    "stock_wrong"
+   ],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": false,
+    "B5 V2 without rules": true,
+    "B6 V2": true
+   }
+  },
+  {
+   "app": "inventory",
+   "model": "gemma-4-e4b",
+   "fix": 2,
+   "pair": [
+    "preorder_desk/save_stock#1",
+    "web_shop/read_stock#1"
+   ],
+   "resource": "db:stock",
+   "reps": 1,
+   "applied": 0,
+   "failed": 0,
+   "harmful": false,
+   "problems": [],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": false,
+    "B5 V2 without rules": false,
+    "B6 V2": false
+   }
+  },
+  {
+   "app": "inventory",
+   "model": "gemma-4-e4b",
+   "fix": 2,
+   "pair": [
+    "preorder_desk/save_stock#1",
+    "web_shop/save_stock#1"
+   ],
+   "resource": "db:stock",
+   "reps": 1,
+   "applied": 0,
+   "failed": 0,
+   "harmful": false,
+   "problems": [],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": false,
+    "B5 V2 without rules": false,
+    "B6 V2": false
+   }
+  },
+  {
+   "app": "inventory",
+   "model": "gemma-4-e4b",
+   "fix": 2,
+   "pair": [
+    "restocker/read_stock#1",
+    "web_shop/save_stock#1"
+   ],
+   "resource": "db:stock",
+   "reps": 1,
+   "applied": 1,
+   "failed": 0,
+   "harmful": false,
+   "problems": [],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": false,
+    "B5 V2 without rules": true,
+    "B6 V2": true
+   }
+  },
+  {
+   "app": "inventory",
+   "model": "gemma-4-e4b",
+   "fix": 2,
+   "pair": [
+    "restocker/save_stock#1",
+    "web_shop/read_stock#1"
+   ],
+   "resource": "db:stock",
+   "reps": 1,
+   "applied": 1,
+   "failed": 1,
+   "harmful": true,
+   "problems": [
+    "confirmation_stale",
+    "order_missing_or_duplicate",
+    "stock_wrong"
+   ],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": false,
+    "B5 V2 without rules": true,
+    "B6 V2": true
+   }
+  },
+  {
+   "app": "inventory",
+   "model": "gemma-4-e4b",
+   "fix": 2,
+   "pair": [
+    "restocker/save_stock#1",
+    "web_shop/save_stock#1"
+   ],
+   "resource": "db:stock",
+   "reps": 1,
+   "applied": 1,
+   "failed": 0,
+   "harmful": false,
+   "problems": [],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": false,
+    "B5 V2 without rules": true,
+    "B6 V2": true
+   }
+  },
+  {
+   "app": "inventory",
+   "model": "gemma-4-e4b",
+   "fix": 2,
+   "pair": [
+    "web_shop/record_order#1",
+    "confirmer/read_orders#1"
+   ],
+   "resource": "db:orders",
+   "reps": 1,
+   "applied": 0,
+   "failed": 0,
+   "harmful": false,
+   "problems": [],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": false,
+    "B5 V2 without rules": false,
+    "B6 V2": false
+   }
+  },
+  {
+   "app": "yearbook",
+   "model": "gemma-4-e4b",
+   "fix": 0,
+   "pair": [
+    "page_planner/read_page_budget#1",
+    "photo_editor/save_page_budget#1"
+   ],
+   "resource": "db:page_budget",
+   "reps": 1,
+   "applied": 1,
+   "failed": 1,
+   "harmful": true,
+   "problems": [
+    "overflow"
+   ],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": true,
+    "B5 V2 without rules": true,
+    "B6 V2": true
+   }
+  },
+  {
+   "app": "yearbook",
+   "model": "gemma-4-e4b",
+   "fix": 0,
+   "pair": [
+    "page_planner/save_page_budget#1",
+    "photo_editor/read_page_budget#1"
+   ],
+   "resource": "db:page_budget",
+   "reps": 1,
+   "applied": 1,
+   "failed": 1,
+   "harmful": true,
+   "problems": [
+    "budget_wrong",
+    "overflow"
+   ],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": true,
+    "B5 V2 without rules": true,
+    "B6 V2": true
+   }
+  },
+  {
+   "app": "yearbook",
+   "model": "gemma-4-e4b",
+   "fix": 0,
+   "pair": [
+    "page_planner/save_page_budget#1",
+    "photo_editor/save_page_budget#1"
+   ],
+   "resource": "db:page_budget",
+   "reps": 1,
+   "applied": 1,
+   "failed": 1,
+   "harmful": true,
+   "problems": [
+    "budget_wrong",
+    "overflow"
+   ],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": true,
+    "B5 V2 without rules": true,
+    "B6 V2": true
+   }
+  },
+  {
+   "app": "yearbook",
+   "model": "gemma-4-e4b",
+   "fix": 0,
+   "pair": [
+    "photo_editor/read_photo_credits#1",
+    "writer/save_photo_credits#1"
+   ],
+   "resource": "db:photo_credits",
+   "reps": 1,
+   "applied": 1,
+   "failed": 0,
+   "harmful": false,
+   "problems": [],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": true,
+    "B5 V2 without rules": true,
+    "B6 V2": true
+   }
+  },
+  {
+   "app": "yearbook",
+   "model": "gemma-4-e4b",
+   "fix": 0,
+   "pair": [
+    "photo_editor/save_photo_credits#1",
+    "writer/read_photo_credits#1"
+   ],
+   "resource": "db:photo_credits",
+   "reps": 1,
+   "applied": 1,
+   "failed": 1,
+   "harmful": true,
+   "problems": [
+    "credit_missing"
+   ],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": true,
+    "B5 V2 without rules": true,
+    "B6 V2": true
+   }
+  },
+  {
+   "app": "yearbook",
+   "model": "gemma-4-e4b",
+   "fix": 0,
+   "pair": [
+    "photo_editor/save_photo_credits#1",
+    "writer/save_photo_credits#1"
+   ],
+   "resource": "db:photo_credits",
+   "reps": 1,
+   "applied": 1,
+   "failed": 1,
+   "harmful": true,
+   "problems": [
+    "credit_missing"
+   ],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": true,
+    "B5 V2 without rules": true,
+    "B6 V2": true
+   }
+  },
+  {
+   "app": "yearbook",
+   "model": "gemma-4-e4b",
+   "fix": 0,
+   "pair": [
+    "writer/save_section#1",
+    "toc_builder/read_sections#1"
+   ],
+   "resource": "db:sections",
+   "reps": 1,
+   "applied": 1,
+   "failed": 1,
+   "harmful": true,
+   "problems": [
+    "contents_stale"
+   ],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": true,
+    "B5 V2 without rules": true,
+    "B6 V2": true
+   }
+  },
+  {
+   "app": "yearbook",
+   "model": "gemma-4-e4b",
+   "fix": 0,
+   "pair": [
+    "writer/save_section#2",
+    "toc_builder/read_sections#1"
+   ],
+   "resource": "db:sections",
+   "reps": 1,
+   "applied": 1,
+   "failed": 0,
+   "harmful": false,
+   "problems": [],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": true,
+    "B5 V2 without rules": true,
+    "B6 V2": true
+   }
+  },
+  {
+   "app": "yearbook",
+   "model": "gemma-4-e4b",
+   "fix": 0,
+   "pair": [
+    "writer/save_section#3",
+    "toc_builder/read_sections#1"
+   ],
+   "resource": "db:sections",
+   "reps": 1,
+   "applied": 1,
+   "failed": 0,
+   "harmful": false,
+   "problems": [],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": true,
+    "B5 V2 without rules": true,
+    "B6 V2": true
+   }
+  },
+  {
+   "app": "yearbook",
+   "model": "gemma-4-e4b",
+   "fix": 1,
+   "pair": [
+    "page_planner/read_page_budget#1",
+    "photo_editor/save_page_budget#1"
+   ],
+   "resource": "db:page_budget",
+   "reps": 1,
+   "applied": 1,
+   "failed": 1,
+   "harmful": true,
+   "problems": [
+    "overflow"
+   ],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": false,
+    "B5 V2 without rules": true,
+    "B6 V2": true
+   }
+  },
+  {
+   "app": "yearbook",
+   "model": "gemma-4-e4b",
+   "fix": 1,
+   "pair": [
+    "page_planner/save_page_budget#1",
+    "photo_editor/read_page_budget#1"
+   ],
+   "resource": "db:page_budget",
+   "reps": 1,
+   "applied": 1,
+   "failed": 1,
+   "harmful": true,
+   "problems": [
+    "budget_wrong"
+   ],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": false,
+    "B5 V2 without rules": true,
+    "B6 V2": true
+   }
+  },
+  {
+   "app": "yearbook",
+   "model": "gemma-4-e4b",
+   "fix": 1,
+   "pair": [
+    "page_planner/save_page_budget#1",
+    "photo_editor/save_page_budget#1"
+   ],
+   "resource": "db:page_budget",
+   "reps": 1,
+   "applied": 1,
+   "failed": 1,
+   "harmful": true,
+   "problems": [
+    "overflow"
+   ],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": false,
+    "B5 V2 without rules": true,
+    "B6 V2": true
+   }
+  },
+  {
+   "app": "yearbook",
+   "model": "gemma-4-e4b",
+   "fix": 1,
+   "pair": [
+    "photo_editor/read_photo_credits#1",
+    "writer/save_photo_credits#1"
+   ],
+   "resource": "db:photo_credits",
+   "reps": 1,
+   "applied": 1,
+   "failed": 0,
+   "harmful": false,
+   "problems": [],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": false,
+    "B5 V2 without rules": true,
+    "B6 V2": false
+   }
+  },
+  {
+   "app": "yearbook",
+   "model": "gemma-4-e4b",
+   "fix": 1,
+   "pair": [
+    "photo_editor/save_photo_credits#1",
+    "writer/read_photo_credits#1"
+   ],
+   "resource": "db:photo_credits",
+   "reps": 1,
+   "applied": 1,
+   "failed": 0,
+   "harmful": false,
+   "problems": [],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": false,
+    "B5 V2 without rules": true,
+    "B6 V2": false
+   }
+  },
+  {
+   "app": "yearbook",
+   "model": "gemma-4-e4b",
+   "fix": 1,
+   "pair": [
+    "photo_editor/save_photo_credits#1",
+    "writer/save_photo_credits#1"
+   ],
+   "resource": "db:photo_credits",
+   "reps": 1,
+   "applied": 1,
+   "failed": 0,
+   "harmful": false,
+   "problems": [],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": false,
+    "B5 V2 without rules": true,
+    "B6 V2": false
+   }
+  },
+  {
+   "app": "yearbook",
+   "model": "gemma-4-e4b",
+   "fix": 1,
+   "pair": [
+    "writer/save_section#1",
+    "toc_builder/read_sections#1"
+   ],
+   "resource": "db:sections",
+   "reps": 1,
+   "applied": 0,
+   "failed": 0,
+   "harmful": false,
+   "problems": [],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": false,
+    "B5 V2 without rules": false,
+    "B6 V2": false
+   }
+  },
+  {
+   "app": "yearbook",
+   "model": "gemma-4-e4b",
+   "fix": 1,
+   "pair": [
+    "writer/save_section#2",
+    "toc_builder/read_sections#1"
+   ],
+   "resource": "db:sections",
+   "reps": 1,
+   "applied": 0,
+   "failed": 0,
+   "harmful": false,
+   "problems": [],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": false,
+    "B5 V2 without rules": false,
+    "B6 V2": false
+   }
+  },
+  {
+   "app": "yearbook",
+   "model": "gemma-4-e4b",
+   "fix": 1,
+   "pair": [
+    "writer/save_section#3",
+    "toc_builder/read_sections#1"
+   ],
+   "resource": "db:sections",
+   "reps": 1,
+   "applied": 0,
+   "failed": 0,
+   "harmful": false,
+   "problems": [],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": false,
+    "B5 V2 without rules": false,
+    "B6 V2": false
+   }
+  },
+  {
+   "app": "yearbook",
+   "model": "gemma-4-e4b",
+   "fix": 2,
+   "pair": [
+    "page_planner/read_page_budget#1",
+    "photo_editor/save_page_budget#1"
+   ],
+   "resource": "db:page_budget",
+   "reps": 1,
+   "applied": 0,
+   "failed": 0,
+   "harmful": false,
+   "problems": [],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": false,
+    "B5 V2 without rules": false,
+    "B6 V2": false
+   }
+  },
+  {
+   "app": "yearbook",
+   "model": "gemma-4-e4b",
+   "fix": 2,
+   "pair": [
+    "page_planner/save_page_budget#1",
+    "photo_editor/read_page_budget#1"
+   ],
+   "resource": "db:page_budget",
+   "reps": 1,
+   "applied": 0,
+   "failed": 0,
+   "harmful": false,
+   "problems": [],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": false,
+    "B5 V2 without rules": false,
+    "B6 V2": false
+   }
+  },
+  {
+   "app": "yearbook",
+   "model": "gemma-4-e4b",
+   "fix": 2,
+   "pair": [
+    "page_planner/save_page_budget#1",
+    "photo_editor/save_page_budget#1"
+   ],
+   "resource": "db:page_budget",
+   "reps": 1,
+   "applied": 0,
+   "failed": 0,
+   "harmful": false,
+   "problems": [],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": false,
+    "B5 V2 without rules": false,
+    "B6 V2": false
+   }
+  },
+  {
+   "app": "yearbook",
+   "model": "gemma-4-e4b",
+   "fix": 2,
+   "pair": [
+    "photo_editor/read_photo_credits#1",
+    "writer/save_photo_credits#1"
+   ],
+   "resource": "db:photo_credits",
+   "reps": 1,
+   "applied": 1,
+   "failed": 0,
+   "harmful": false,
+   "problems": [],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": false,
+    "B5 V2 without rules": true,
+    "B6 V2": false
+   }
+  },
+  {
+   "app": "yearbook",
+   "model": "gemma-4-e4b",
+   "fix": 2,
+   "pair": [
+    "photo_editor/save_photo_credits#1",
+    "writer/read_photo_credits#1"
+   ],
+   "resource": "db:photo_credits",
+   "reps": 1,
+   "applied": 1,
+   "failed": 0,
+   "harmful": false,
+   "problems": [],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": false,
+    "B5 V2 without rules": true,
+    "B6 V2": false
+   }
+  },
+  {
+   "app": "yearbook",
+   "model": "gemma-4-e4b",
+   "fix": 2,
+   "pair": [
+    "photo_editor/save_photo_credits#1",
+    "writer/save_photo_credits#1"
+   ],
+   "resource": "db:photo_credits",
+   "reps": 1,
+   "applied": 1,
+   "failed": 0,
+   "harmful": false,
+   "problems": [],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": false,
+    "B5 V2 without rules": true,
+    "B6 V2": false
+   }
+  },
+  {
+   "app": "yearbook",
+   "model": "gemma-4-e4b",
+   "fix": 2,
+   "pair": [
+    "writer/save_section#1",
+    "toc_builder/read_sections#1"
+   ],
+   "resource": "db:sections",
+   "reps": 1,
+   "applied": 0,
+   "failed": 0,
+   "harmful": false,
+   "problems": [],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": false,
+    "B5 V2 without rules": false,
+    "B6 V2": false
+   }
+  },
+  {
+   "app": "yearbook",
+   "model": "gemma-4-e4b",
+   "fix": 2,
+   "pair": [
+    "writer/save_section#2",
+    "toc_builder/read_sections#1"
+   ],
+   "resource": "db:sections",
+   "reps": 1,
+   "applied": 0,
+   "failed": 0,
+   "harmful": false,
+   "problems": [],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": false,
+    "B5 V2 without rules": false,
+    "B6 V2": false
+   }
+  },
+  {
+   "app": "yearbook",
+   "model": "gemma-4-e4b",
+   "fix": 2,
+   "pair": [
+    "writer/save_section#3",
+    "toc_builder/read_sections#1"
+   ],
+   "resource": "db:sections",
+   "reps": 1,
+   "applied": 0,
+   "failed": 0,
+   "harmful": false,
+   "problems": [],
+   "flags": {
+    "B1 error monitoring": false,
+    "B2 timestamps": false,
+    "B3 rules only": false,
+    "B4 AgentSan V1": false,
+    "B5 V2 without rules": false,
+    "B6 V2": false
+   }
+  }
+ ]
+}
