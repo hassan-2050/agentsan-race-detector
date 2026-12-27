@@ -25,6 +25,11 @@ REFUSED = "REFUSED: someone changed this after you read it. Read it again, recom
 RULE = " Make exactly one tool call at a time and wait for its result. If a save is refused, read again and redo it. When finished, reply DONE."
 
 
+def yes(b):
+    """Sentry's Explore API returns booleans as null, so flags travel as text."""
+    return "yes" if b else "no"
+
+
 def fn(name, desc, **props):
     return {"type": "function", "function": {"name": name, "description": desc, "parameters": {
         "type": "object", "properties": props, "required": list(props)}}}
@@ -153,7 +158,7 @@ class Run:
         with telemetry.span("gen_ai.execute_tool", f"execute_tool {op}", parent, links, **self.common(agent), **{
                 "gen_ai.tool.name": op, "gen_ai.tool.call.arguments": json.dumps(args), "race.key": name,
                 **{f"race.{k}": json.dumps(row[k]) for k in ("reads", "writes", "links", "version_links")},
-                "race.checked": checked, "race.atomic": t.atomic, "race.v1_sync": sync or "none"}) as s:
+                "race.checked": yes(checked), "race.atomic": yes(t.atomic), "race.v1_sync": sync or "none"}) as s:
             ref = {"trace_id": s.trace_id, "span_id": s.span_id or uuid.uuid4().hex[:16]}
             row.update(id=ref["span_id"], start=time.time())
             if t.reads:
@@ -221,7 +226,7 @@ class Run:
                     tg.create_task(self.agent(a, root))
             state = self.store.all()
             problems = self.app.problems(state)
-            root.set_attributes({"race.ok": not problems, "race.problems": json.dumps(problems), "race.applied": self.applied, "race.diverged": self.diverged})
+            root.set_attributes({"race.result": "failed" if problems else "ok", "race.order": "impossible" if self.diverged else "forced" if self.applied else "natural", "race.ok": not problems, "race.problems": json.dumps(problems), "race.applied": self.applied, "race.diverged": self.diverged})
             if problems:
                 root.status = "error"
         return {"run_id": self.run_id, "app": self.app.name, "model": self.model, "seed": self.seed, "fix": self.fix, "force": self.force,
