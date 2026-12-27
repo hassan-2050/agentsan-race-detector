@@ -30,9 +30,8 @@ It's a stand-in for any team of agents that shares files, a database or a docume
 
 ## Demo
 
-{% embed https://youtu.be/wFx1JdHlGf8 %}
+{% embed https://youtu.be/QFhhYaphAW0 %}
 
-<!-- TODO Hassan: replace the link above with the new video after uploading it -->
 The video starts with a real run going wrong, then walks through the traces below.
 
 ## Code
