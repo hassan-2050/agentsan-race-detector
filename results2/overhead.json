@@ -1,0 +1,34 @@
+{
+ "cpu": "x86_64",
+ "python": "3.12.16",
+ "record": {
+  "plain_span_us": 17.856195336207747,
+  "extra_us_per_tool_call": 11.412369785830379,
+  "extra_us_p95_block": 12.72246241569519,
+  "extra_bytes_per_tool_call": 254
+ },
+ "detect": {
+  "traces": 640,
+  "median_ms": 0.05859194789081812,
+  "p95_ms": 0.07904600352048874,
+  "max_ms": 0.1349069643765688,
+  "all_traces_ms": 37.667134776711464,
+  "median_tool_calls": 11.0,
+  "median_run_s": 10.38913708704058
+ },
+ "extra_share_of_run_percent": 0.0012083396974396263,
+ "synthetic_10_agents_20_resources": {
+  "100": {
+   "seconds": 0.004093765048310161,
+   "findings": 182
+  },
+  "1000": {
+   "seconds": 0.23213749495334923,
+   "findings": 17410
+  },
+  "3000": {
+   "seconds": 2.1041822801344097,
+   "findings": 157888
+  }
+ }
+}

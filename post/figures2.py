@@ -10,7 +10,7 @@ sys.path.insert(0, str(POST.parent))
 A = json.loads((POST.parent / "results2/main/analysis-sentry.json").read_text())
 P = json.loads((POST.parent / "results2/posthoc/analysis-sentry.json").read_text())
 INK, SOFT, GRID, V1, V2 = "#191919", "#666666", "#e7e7e7", "#f47230", "#257de0"
-M1, M2 = "B4 AgentSan V1", "B6 V2"
+M0, M1, M2 = "B1 error monitoring", "B4 AgentSan V1", "B6 V2"
 APPS = {"yearbook": "School yearbook", "inventory": "School-supplies shop", "appointments": "Clinic (held out)"}
 MODELS = {"gemma-4-e4b": "Gemma 4 E4B", "qwen3-30b-a3b": "Qwen3-30B-A3B"}
 FIX = {0: "Before", 1: "Fix 1", 2: "Fix 2", 3: "Fix 3", 4: "Fix 4*"}
@@ -78,6 +78,29 @@ def fixes():
     return svg(1120, y + 42, "".join(out))
 
 
+def scores():
+    X = (560, 700, 830, 960)
+    out = [t(40, 46, "Scores on 240 forced orders, 87 of them harmful", 25, weight=700)]
+    out += [t(x, 92, h, 17, anchor="middle", weight=700) for x, h in zip(X, ("Found", "Precision", "Recall", "F1"))]
+    y = 108
+    for k, sub, rows in (("all", "All three apps", ((M0, "Sentry error monitoring"), (M1, "AgentSan V1"), (M2, "AgentSan V2"))), ("held-out app", "Clinic only (never seen before)", ((M1, "AgentSan V1"), (M2, "AgentSan V2")))):
+        out.append(t(40, y + 24, sub, 15, SOFT))
+        y += 36
+        for m, name in rows:
+            d, w = score(k, m), 700 if m == M2 else 400
+            if m == M2:
+                out.append(f'<rect x="28" y="{y}" width="1004" height="38" rx="6" fill="#e6f0fc"/>')
+            out.append(t(40, y + 25, name, 18, weight=w))
+            v = [f"{d['tp']} of {d['tp'] + d['fn']}"] + ["none" if d[q] is None else f"{d[q]:.2f}" for q in ("precision", "recall", "f1")]
+            out += [t(x, y + 25, s, 18, anchor="middle", weight=w) for x, s in zip(X, v)]
+            y += 40
+        y += 8
+    o = json.loads((POST.parent / "results2/overhead.json").read_text())
+    out.append(t(40, y + 26, "190 forced runs gave a wrong result. Sentry issues created: 0", 18, weight=700))
+    out.append(t(40, y + 54, f"Cost: about {o['record']['extra_us_per_tool_call']:.0f} microseconds per tool call, no extra tokens. Checking a trace: {o['detect']['median_ms']:.2f} ms", 16, SOFT))
+    return svg(1060, y + 78, "".join(out))
+
+
 def trace(tid, label=None):
     return f'<a href="https://kj-ro.sentry.io/explore/traces/trace/{tid}/">{label or tid[:12]}</a>'
 
@@ -92,8 +115,8 @@ def page(figs):
     ci = lambda d, k: "n/a" if d[k] is None else f"{d[k]:.2f} <small>({d[k + '_ci'][0]:.2f}–{d[k + '_ci'][1]:.2f})</small>"
     names = {"B1 error monitoring": "Error monitoring", "B2 timestamps": "Close timestamps", "B3 rules only": "Rules on the final state", M1: "V1 detector", "B5 V2 without rules": "V2 without rules", M2: "V2 detector"}
     def table(k):
-        return "<table><tr><th>Method<th>Found<th>Missed<th>False alarms<th>Precision<th>Recall</tr>" + "".join(
-            td(n, (d := score(k, m))["tp"], d["fn"], d["fp"], ci(d, "precision"), ci(d, "recall")) for m, n in names.items()) + "</table>"
+        return "<table><tr><th>Method<th>Found<th>Missed<th>False alarms<th>Precision<th>Recall<th>F1</tr>" + "".join(
+            td(n, (d := score(k, m))["tp"], d["fn"], d["fp"], ci(d, "precision"), ci(d, "recall"), ci(d, "f1")) for m, n in names.items()) + "</table>"
     summ = "".join(td(APPS[s["app"]], MODELS[s["model"]], FIX[s["fix"]], f"{s['normal_ok']}/{s['normal']}", f"{s['forced_ok']}/{s['forced']}", s["diverged"], s["diverged_failed"], f"{s['harmful_pairs']}/{s['pairs']}", f"{s['wall_s']} s") for s in A["summary"] + P["summary"])
     ex = []
     for a in APPS:
@@ -112,6 +135,7 @@ def page(figs):
 <div class=w>{figs['fig-v2-found']}</div><div class=w>{figs['fig-v2-fixes']}</div>
 <h2>Every method, all apps</h2><div class=w>{table('all')}</div>
 <p class=s>In brackets: 95% bootstrap intervals over cases. The same pairs recur across fixes and models, so the real uncertainty is larger. Error monitoring and rules on the final state find nothing by design, because the traces all passed. Close timestamps means under 1 second apart; I chose the start times, so that comparison is weak.</p>
+<p>190 of the forced runs gave a wrong result. Sentry created no issue for any of them, because nothing threw an exception.</p>
 <h2>The clinic only (written after the detector was frozen)</h2><div class=w>{table('held-out app')}</div>
 <h2>Every group of runs</h2><div class=w><table><tr><th>App<th>Model<th>Version<th>Normal runs OK<th>Forced runs OK<th>Order impossible<th>Of those, failed anyway<th>Harmful orders<th>Median time</tr>{summ}</table></div>
 <p class=s>"Failed anyway": the order could not happen, but holding a step back exposed another problem. These are not counted as harmful orders.</p>
@@ -120,7 +144,7 @@ def page(figs):
 
 
 if __name__ == "__main__":
-    figs = {"fig-v2-found": found(), "fig-v2-fixes": fixes()}
+    figs = {"fig-v2-found": found(), "fig-v2-fixes": fixes(), "fig-v2-scores": scores()}
     raw = POST / "raw"
     raw.mkdir(exist_ok=True)
     for name, s in figs.items():

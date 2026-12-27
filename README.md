@@ -18,11 +18,18 @@ The first detector trusted version checks, and missed the order bugs behind them
 
 ![Harmful orders found by each detector](post/fig-v2-found.png)
 
-| | V1 | V2 |
-|---|---|---|
-| Harmful orders found | 54 of 87 | 86 of 87 |
-| In the held-out clinic app | 24 of 38 | 38 of 38 |
-| False alarms, out of 153 harmless orders | 26 | 44 |
+| | Error monitoring | V1 | V2 |
+|---|---|---|---|
+| Harmful orders found | 0 of 87 | 54 of 87 | 86 of 87 |
+| In the held-out clinic app | 0 of 38 | 24 of 38 | 38 of 38 |
+| False alarms, out of 153 harmless orders | 0 | 26 | 44 |
+| Precision | none raised | 0.68 | 0.66 |
+| Recall | 0.00 | 0.62 | 0.99 |
+| F1 | 0.00 | 0.65 | 0.79 |
+
+190 forced runs gave a wrong result, and Sentry created no issue for any of them, because nothing threw an exception.
+
+Overhead (`results2/overhead.json`): about 11 microseconds per tool call to record reads and writes, no extra tokens, and 0.06 ms to check a finished trace.
 
 ![Forced runs that broke each app, before and after each fix](post/fig-v2-fixes.png)
 
@@ -36,6 +43,7 @@ The first detector trusted version checks, and missed the order bugs behind them
 python -m pytest tests2                 # no model or Sentry needed
 ./run-counted.sh                        # set the model paths inside first
 python -m agentsan2.analyse results2/main --source sentry
+python -m agentsan2.overhead            # what the detector costs
 python -m agentsan2.demo                # one live clinic run with a bad order forced
 ```
 
