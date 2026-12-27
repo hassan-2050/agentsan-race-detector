@@ -55,6 +55,7 @@ class App:
     agents: dict
     problems: object            # final state -> list of strings. Ground truth, independent of detector and rules
     rules: list
+    place: str = ""             # ends the system prompt's first sentence
     waits: dict = field(default_factory=dict)       # fix level -> {agent: agent it waits for}
 
 
@@ -182,7 +183,7 @@ class Run:
                 inbox.append(await self.mail[w].receive())
                 self.idle.discard(name)
                 self.stats["barrier_wait_s"] += time.perf_counter() - t
-            msgs = [{"role": "system", "content": f"You are the {name.replace('_', ' ')}." + RULE}, {"role": "user", "content": a.task}]
+            msgs = [{"role": "system", "content": f"You are the {name.replace('_', ' ')}{self.app.place}." + RULE}, {"role": "user", "content": a.task}]
             for _ in range(MAX_TURNS):
                 with telemetry.span("gen_ai.chat", f"chat {self.model}", parent, **self.common(name), **{
                         "gen_ai.provider.name": "llama.cpp", "gen_ai.request.model": self.model}) as s:

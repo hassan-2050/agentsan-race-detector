@@ -39,6 +39,7 @@ def make(name, start, customer, n):
 
 APP = App(
     name="inventory",
+    place=" of a school-supplies shop",
     state={"stock": START, "orders": [], "confirmed": []},
     tools={
         "read_stock": Tool(fn("read_stock", "Read how many backpacks are in stock."), reads="stock", view=lambda v: {"backpacks": v}),

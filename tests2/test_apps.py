@@ -36,9 +36,9 @@ def test_v2_finds_every_order_that_breaks_the_app_at_every_fix_level(name):
         for _, _, _, p in conflicts(r["spans"]):
             _, f = go(name, fix=fix, force=(p["first"], p["second"]))
             assert f["applied"] != f["diverged"]
-            if not f["ok"]:
-                assert f["applied"]
+            if not f["ok"] and f["applied"]:     # an impossible order still delays a step, which can expose another pair
                 bad.add(baselines.ident(p))
+            assert fix < 2 or f["ok"], f["problems"]
         print(name, "fix", fix, "found", len(found), "harmful", len(bad), "missed", bad - found)
         assert bad <= found
         broken_after[fix] = len(bad)

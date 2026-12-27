@@ -36,6 +36,7 @@ def problems(s):
 spread = lambda r: min(18, r["read_page_budget"]["pages_left"])
 APP = App(
     name="yearbook",
+    place=" of a school yearbook",
     state={"page_budget": COVER, "photo_credits": [], "photo_spread": 0, "contents": [], "sections": [{"title": t, "pages": 8} for t in SECTIONS]},
     tools={
         "read_page_budget": Tool(fn("read_page_budget", "Read how many pages are used and how many are left."), reads="page_budget",
@@ -59,7 +60,7 @@ APP = App(
         "photo_editor": Agent("First read the page budget. The photo spread should have 18 pages. If pages_left is less than 18, the spread gets exactly pages_left "
                               "pages instead. Save the page budget with new_total = pages_used + spread pages, then save the photo spread. Then read the photo credits "
                               "and save the list with 'Sara (sports day)' and 'Omar (science fair)' added, keeping every existing credit.",
-                              ("read_page_budget", "save_page_budget", "save_photo_spread", "read_photo_credits", "save_photo_credits"), 3,
+                              ("read_page_budget", "save_photo_spread", "save_page_budget", "read_photo_credits", "save_photo_credits"), 3,
                               [("read_page_budget", None), ("save_page_budget", lambda r: {"new_total": r["read_page_budget"]["pages_used"] + spread(r)}),
                                ("save_photo_spread", lambda r: {"pages": spread(r)}), ("read_photo_credits", None),
                                ("save_photo_credits", lambda r: {"credits": r["read_photo_credits"] + CREDITS[:2]})]),
